@@ -3,8 +3,8 @@
   "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/marca-ropa-y-diseno/alo-yoga/gorra-alo-yoga-tela-sarga-verde-por-mayor",
   "nombre": "Gorra Alo Yoga Tela Sarga Verde - Por Mayor",
   "precio_proveedor": 7500,
-  "stock_disponible": true,
-  "stock_cantidad": 1,
+  "stock_disponible": false,
+  "stock_cantidad": 0,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/4c604e10c2b1e8e4fe025ae09e4ef4a804fcb2914808668a813b2657b4937a74320487.jpg",
   "categorias": [
@@ -21,7 +21,7 @@
   "nombre": "Gorra Alo Yoga Tela Sarga Azul - Por Mayor",
   "precio_proveedor": 7500,
   "stock_disponible": true,
-  "stock_cantidad": 5,
+  "stock_cantidad": 1,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/cd61c130512e1cd994fdd14a256bfa22bf3b67f24d839cc02f7f866168b03d2e320487.jpg",
   "categorias": [
@@ -30,23 +30,6 @@
    "gorras",
    "marca-ropa-y-diseno",
    "alo-yoga"
-  ],
-  "categoria_principal": "gorras"
- },
- {
-  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/moto/fox/gorra-moto-fox-mod-3-por-mayor",
-  "nombre": "Gorra Moto FOX Mod 3 - Por Mayor",
-  "precio_proveedor": 7500,
-  "stock_disponible": false,
-  "stock_cantidad": 0,
-  "stock_ilimitado": false,
-  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/91b87014152a780be2bc4f1bc24649478982e15a9d8437ba6a8d603f38539e81320487.jpg",
-  "categorias": [
-   "verano",
-   "adulto",
-   "gorras",
-   "moto",
-   "fox"
   ],
   "categoria_principal": "gorras"
  },
@@ -106,7 +89,7 @@
   "nombre": "Gorra Alpinestars Tela Sarga Negro - Por Mayor",
   "precio_proveedor": 7500,
   "stock_disponible": true,
-  "stock_cantidad": 8,
+  "stock_cantidad": 4,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/39c336277f2e341035ce9fd1c80f14f4aaa5abe3bbdb1399a0319e6f2afcd6ad320487.jpg",
   "categorias": [
@@ -115,22 +98,6 @@
    "gorras",
    "moto",
    "alpinestars"
-  ],
-  "categoria_principal": "gorras"
- },
- {
-  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/rip-curl/gorra-rip-curl-tela-sarga-beige-por-mayor",
-  "nombre": "Gorra Rip Curl Tela Sarga Beige - Por Mayor",
-  "precio_proveedor": 7500,
-  "stock_disponible": false,
-  "stock_cantidad": 0,
-  "stock_ilimitado": false,
-  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/d10733cd33a75150bf4cebad18e33da8251fecb8ad11ff58afdced8371676016320487.jpg",
-  "categorias": [
-   "verano",
-   "adulto",
-   "gorras",
-   "rip-curl"
   ],
   "categoria_principal": "gorras"
  },
@@ -624,22 +591,6 @@
   "categoria_principal": "gorras"
  },
  {
-  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/layners/gorra-layners-plana-mod-34-por-mayor",
-  "nombre": "Gorra Layner&#039;s Plana Mod 34 - Por Mayor",
-  "precio_proveedor": 7500,
-  "stock_disponible": false,
-  "stock_cantidad": 0,
-  "stock_ilimitado": false,
-  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/c5988b70797901cf1e15c6f256a13b00f786f9b3350201453fec885fcb1c3e21320487.jpg",
-  "categorias": [
-   "verano",
-   "adulto",
-   "gorras",
-   "layners"
-  ],
-  "categoria_principal": "gorras"
- },
- {
   "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/layners/gorra-layners-plana-mod-32-por-mayor",
   "nombre": "Gorra Layner&#039;s Plana Mod 32 - Por Mayor",
   "precio_proveedor": 7500,
@@ -647,22 +598,6 @@
   "stock_cantidad": 2,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/f26f2fc2148dd59a54c73b391be609129bde1bb0b58e248fa7578ef0635c604e320487.jpg",
-  "categorias": [
-   "verano",
-   "adulto",
-   "gorras",
-   "layners"
-  ],
-  "categoria_principal": "gorras"
- },
- {
-  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/layners/gorra-layners-plana-mod-25-por-mayor",
-  "nombre": "Gorra Layner&#039;s Plana Mod 25 - Por Mayor",
-  "precio_proveedor": 7500,
-  "stock_disponible": false,
-  "stock_cantidad": 0,
-  "stock_ilimitado": false,
-  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/3428da6372d93a6bd1d7dd0c13ad732704c507ea1cb5d98a23c9cb3f29b446af320487.jpg",
   "categorias": [
    "verano",
    "adulto",
@@ -916,23 +851,6 @@
    "gorras",
    "deportivas",
    "ny"
-  ],
-  "categoria_principal": "gorras"
- },
- {
-  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/deportivas/nike/gorra-nike-sb-negro-por-mayor",
-  "nombre": "Gorra Nike SB Negro - Por Mayor",
-  "precio_proveedor": 6500,
-  "stock_disponible": false,
-  "stock_cantidad": 0,
-  "stock_ilimitado": false,
-  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/8e8b80bd0959f0b03afeb7d705eeab8189581db44eafbcf27da063d5940b44f3320487.jpg",
-  "categorias": [
-   "verano",
-   "adulto",
-   "gorras",
-   "deportivas",
-   "nike"
   ],
   "categoria_principal": "gorras"
  },
@@ -1328,22 +1246,6 @@
   "categoria_principal": "gorras"
  },
  {
-  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/black-company/black-company-semicurva-modelo-1",
-  "nombre": "Black Company, Semicurva modelo 1",
-  "precio_proveedor": 7500,
-  "stock_disponible": false,
-  "stock_cantidad": 0,
-  "stock_ilimitado": false,
-  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/8b220055451b414ead1107c4bdd1376f3abdb1ebd47ad8a11c33554db7b5c530320487.jpg",
-  "categorias": [
-   "verano",
-   "adulto",
-   "gorras",
-   "black-company"
-  ],
-  "categoria_principal": "gorras"
- },
- {
   "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/black-company/black-company-semicurva-modelo-2",
   "nombre": "Black Company, Semicurva modelo 2",
   "precio_proveedor": 7500,
@@ -1555,8 +1457,8 @@
   "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/black-company/black-company-semicurva-modelo-15",
   "nombre": "Black Company, Semicurva modelo 15",
   "precio_proveedor": 7500,
-  "stock_disponible": true,
-  "stock_cantidad": 3,
+  "stock_disponible": false,
+  "stock_cantidad": 0,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/80471c0fa05ad6db26e87683fd2343244d4a7681c825803318f2c68e01fc96ed320487.jpg",
   "categorias": [
@@ -1731,8 +1633,8 @@
   "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/black-company/black-company-semicurva-modelo-27",
   "nombre": "Black Company, Semicurva modelo 27",
   "precio_proveedor": 7500,
-  "stock_disponible": true,
-  "stock_cantidad": 2,
+  "stock_disponible": false,
+  "stock_cantidad": 0,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/8700365a2e962d66e5086b2b18d55318d98db0f1e79f8bedf7158d3cb5e29fbf320487.jpg",
   "categorias": [
@@ -1792,8 +1694,8 @@
   "categoria_principal": "gorras"
  },
  {
-  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/made-in-mato/made-in-mato-23",
-  "nombre": "Made in mato 23",
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/made-in-mato/gorra-made-in-mato-bordada-trucker-mod-23-por-mayor",
+  "nombre": "Gorra Made In Mato Bordada Trucker (Mod 23) - Por Mayor",
   "precio_proveedor": 6500,
   "stock_disponible": true,
   "stock_cantidad": 1,
@@ -1808,8 +1710,8 @@
   "categoria_principal": "gorras"
  },
  {
-  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/made-in-mato/made-in-mato-22",
-  "nombre": "Made in mato 22",
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/made-in-mato/gorra-made-in-mato-bordada-trucker-mod-22-por-mayor",
+  "nombre": "Gorra Made In Mato Bordada Trucker (Mod 22) - Por Mayor",
   "precio_proveedor": 6500,
   "stock_disponible": true,
   "stock_cantidad": 3,
@@ -1824,8 +1726,8 @@
   "categoria_principal": "gorras"
  },
  {
-  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/made-in-mato/made-in-mato-21",
-  "nombre": "Made in mato 21",
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/made-in-mato/gorra-made-in-mato-bordada-trucker-mod-21-por-mayor",
+  "nombre": "Gorra Made In Mato Bordada Trucker (Mod 21) - Por Mayor",
   "precio_proveedor": 6500,
   "stock_disponible": true,
   "stock_cantidad": 2,
@@ -1840,8 +1742,8 @@
   "categoria_principal": "gorras"
  },
  {
-  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/made-in-mato/made-in-mato-3",
-  "nombre": "MADE IN MATO 3",
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/made-in-mato/gorra-made-in-mato-bordada-trucker-mod-3-por-mayor",
+  "nombre": "Gorra Made In Mato Bordada Trucker (Mod 3) - Por Mayor",
   "precio_proveedor": 6500,
   "stock_disponible": true,
   "stock_cantidad": 1,
@@ -1979,7 +1881,7 @@
   "nombre": "PLANA, Corte Japonés, Aerobill NEGRO",
   "precio_proveedor": 7000,
   "stock_disponible": true,
-  "stock_cantidad": 7,
+  "stock_cantidad": 4,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/0b8f66d60af1bdbea0b37eb79e97a6f903a5cb29d8b3bc13c55c64fc6448e2dd320487.jpg",
   "categorias": [
@@ -1995,7 +1897,7 @@
   "nombre": "PLANA, Corte Japonés, Aerobill BLANCO",
   "precio_proveedor": 7000,
   "stock_disponible": true,
-  "stock_cantidad": 7,
+  "stock_cantidad": 4,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/d980f1e16535fc3dc5a5949657486e496b0ed852caf98f885639c1295fa3d0c1320487.jpg",
   "categorias": [
@@ -8598,25 +8500,9 @@
   "nombre": "CERRADA Atrás, Plana, CELTICS 2",
   "precio_proveedor": 8000,
   "stock_disponible": true,
-  "stock_cantidad": 9,
+  "stock_cantidad": 7,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/66099efce36a7057777995a6d00491d9789e90c32c0500150f6af2e257d6d6f1320487.jpg",
-  "categorias": [
-   "verano",
-   "adulto",
-   "gorras",
-   "cerradas-atras"
-  ],
-  "categoria_principal": "gorras"
- },
- {
-  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/cerradas-atras/cerrada-atras-plana-as-mlb-verde",
-  "nombre": "CERRADA Atrás, Plana, A&#039;s MLB VERDE",
-  "precio_proveedor": 8000,
-  "stock_disponible": true,
-  "stock_cantidad": 3,
-  "stock_ilimitado": false,
-  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/c8aee35744119e04f35406c375ecb18fcb96d9f361eea5fc6cd1b11cfbb36e9c320487.jpg",
   "categorias": [
    "verano",
    "adulto",
