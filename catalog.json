@@ -34,6 +34,23 @@
   "categoria_principal": "gorras"
  },
  {
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/marca-ropa-y-diseno/alo-yoga/gorra-alo-yoga-tela-sarga-beige-por-mayor",
+  "nombre": "Gorra Alo Yoga Tela Sarga Beige - Por Mayor",
+  "precio_proveedor": 7500,
+  "stock_disponible": true,
+  "stock_cantidad": 1,
+  "stock_ilimitado": false,
+  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/8eb417da18692bdf382a4dd4f17e50f984c723c817e338a7b458be8653011df2320487.jpg",
+  "categorias": [
+   "verano",
+   "adulto",
+   "gorras",
+   "marca-ropa-y-diseno",
+   "alo-yoga"
+  ],
+  "categoria_principal": "gorras"
+ },
+ {
   "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/deportivas/nike/gorra-nike-tela-sarga-verde-por-mayor",
   "nombre": "Gorra Nike Tela Sarga Verde - Por Mayor",
   "precio_proveedor": 7500,
@@ -102,23 +119,6 @@
   "categoria_principal": "gorras"
  },
  {
-  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/deportivas/ny/gorra-ny-yankees-tela-sarga-verde-por-mayor",
-  "nombre": "Gorra NY Yankees Tela Sarga Verde - Por Mayor",
-  "precio_proveedor": 7500,
-  "stock_disponible": true,
-  "stock_cantidad": 3,
-  "stock_ilimitado": false,
-  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/45bef22fd68bb44abc6b842d0648e0743dcc84f3945be3b16bec85d72ee0f60c320487.jpg",
-  "categorias": [
-   "verano",
-   "adulto",
-   "gorras",
-   "deportivas",
-   "ny"
-  ],
-  "categoria_principal": "gorras"
- },
- {
   "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/moto/alpinestars/gorra-alpinestars-tela-sarga-verde-por-mayor",
   "nombre": "Gorra Alpinestars Tela Sarga Verde - Por Mayor",
   "precio_proveedor": 7500,
@@ -174,7 +174,7 @@
   "nombre": "Gorra Alpinestars Tela Sarga Negro - Por Mayor",
   "precio_proveedor": 7500,
   "stock_disponible": true,
-  "stock_cantidad": 4,
+  "stock_cantidad": 5,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/39c336277f2e341035ce9fd1c80f14f4aaa5abe3bbdb1399a0319e6f2afcd6ad320487.jpg",
   "categorias": [
@@ -239,7 +239,7 @@
   "nombre": "Gorra Quicksilver Tela Sarga Negro - Por Mayor",
   "precio_proveedor": 7500,
   "stock_disponible": true,
-  "stock_cantidad": 6,
+  "stock_cantidad": 5,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/24eee00da6697fe50ba08f85d6220160ad43dd190021e0e7ac87ac69763951ff320487.jpg",
   "categorias": [
@@ -335,8 +335,8 @@
   "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/deportivas/nike/gorra-nike-trail-plana-pro-dri-fit-verde-ocre-por-mayor",
   "nombre": "Gorra Nike Trail Plana Pro Dri-Fit Verde Ocre - Por Mayor",
   "precio_proveedor": 7000,
-  "stock_disponible": true,
-  "stock_cantidad": 1,
+  "stock_disponible": false,
+  "stock_cantidad": 0,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/913ccc8845a2f5fd8ed237f21c3735c2f265f425ba92fe040af2430e7dc7eeed320487.jpg",
   "categorias": [
@@ -546,7 +546,7 @@
   "nombre": "Gorra Jordan Flex Aplique Chico Mod 18 - Por Mayor",
   "precio_proveedor": 7000,
   "stock_disponible": true,
-  "stock_cantidad": 13,
+  "stock_cantidad": 9,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/9a0ca2281b2eb55fc6a237d9f51cd772544a0363714ecff73bf86e00a56c4fa0320487.jpg",
   "categorias": [
@@ -563,7 +563,7 @@
   "nombre": "Gorra Jordan Flex Aplique Chico Mod 17 - Por Mayor",
   "precio_proveedor": 7000,
   "stock_disponible": true,
-  "stock_cantidad": 15,
+  "stock_cantidad": 8,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/304d6a3f2ba059bb8ab1de9e5c762e9bc96955f443b8e327ec40bd40d3a6f86e320487.jpg",
   "categorias": [
@@ -580,7 +580,7 @@
   "nombre": "Gorra Jordan Flex Aplique Chico Mod 16 - Por Mayor",
   "precio_proveedor": 7000,
   "stock_disponible": true,
-  "stock_cantidad": 10,
+  "stock_cantidad": 3,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/b571b9780196c43e5f14f750ec6b1864915e69a44308769716b45f6dc60c6a1e320487.jpg",
   "categorias": [
@@ -662,8 +662,8 @@
   "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/deportivas/jordan/gorra-jordan-flex-aplique-chico-mod-11-por-mayor",
   "nombre": "Gorra Jordan Flex Aplique Chico Mod 11 - Por Mayor",
   "precio_proveedor": 7000,
-  "stock_disponible": true,
-  "stock_cantidad": 7,
+  "stock_disponible": false,
+  "stock_cantidad": 0,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/3c5ac45a34ebb711a27937e6336fd6c6a241c6444cec0bebbb3d7f78750dfa7f320487.jpg",
   "categorias": [
@@ -695,8 +695,8 @@
   "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/layners/gorra-layners-plana-mod-32-por-mayor",
   "nombre": "Gorra Layner&#039;s Plana Mod 32 - Por Mayor",
   "precio_proveedor": 7500,
-  "stock_disponible": true,
-  "stock_cantidad": 2,
+  "stock_disponible": false,
+  "stock_cantidad": 0,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/f26f2fc2148dd59a54c73b391be609129bde1bb0b58e248fa7578ef0635c604e320487.jpg",
   "categorias": [
@@ -775,8 +775,8 @@
   "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/layners/gorra-layners-plana-mod-17-por-mayor",
   "nombre": "Gorra Layner&#039;s Plana Mod 17 - Por Mayor",
   "precio_proveedor": 7500,
-  "stock_disponible": true,
-  "stock_cantidad": 1,
+  "stock_disponible": false,
+  "stock_cantidad": 0,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/934d0375dbb2a1cabd35d5613263880deb52d229ce966233a4e025a99167fc03320487.jpg",
   "categorias": [
@@ -791,8 +791,8 @@
   "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/layners/gorra-layners-plana-mod-16-por-mayor",
   "nombre": "Gorra Layner&#039;s Plana Mod 16 - Por Mayor",
   "precio_proveedor": 7500,
-  "stock_disponible": true,
-  "stock_cantidad": 2,
+  "stock_disponible": false,
+  "stock_cantidad": 0,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/5f254ed0fb35f852b6911f8edbd26d33f323c4c64c0b40f637b9b7a06629177a320487.jpg",
   "categorias": [
@@ -807,8 +807,8 @@
   "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/layners/gorra-layners-plana-mod-13-por-mayor",
   "nombre": "Gorra Layner&#039;s Plana Mod 13 - Por Mayor",
   "precio_proveedor": 7500,
-  "stock_disponible": true,
-  "stock_cantidad": 1,
+  "stock_disponible": false,
+  "stock_cantidad": 0,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/f4d34c31dfcb539146ee6756f903c4a3ff7b10a384ae3b25f9eee4e3f94a08fc320487.jpg",
   "categorias": [
@@ -875,7 +875,7 @@
   "nombre": "Gorra Rusty Tela Sarga Negro - Por Mayor",
   "precio_proveedor": 7500,
   "stock_disponible": true,
-  "stock_cantidad": 3,
+  "stock_cantidad": 2,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/60400b407d44ca8b0be2f78c53f463f502b1662143a5927e051ad769515ebb96320487.jpg",
   "categorias": [
@@ -892,7 +892,7 @@
   "nombre": "Gorra NY Yankees Tela Sarga Negro - Por Mayor",
   "precio_proveedor": 7500,
   "stock_disponible": true,
-  "stock_cantidad": 7,
+  "stock_cantidad": 6,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/7b66e31d312dc33803273e594a73c0b3a602c2efbe824c7fe0a3549ced657c55320487.jpg",
   "categorias": [
@@ -926,7 +926,7 @@
   "nombre": "Gorra NY Yankees Tela Sarga Marrón - Por Mayor",
   "precio_proveedor": 7500,
   "stock_disponible": true,
-  "stock_cantidad": 2,
+  "stock_cantidad": 1,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/0ea309b823b707f3c33454db1a08e42daaa153066e6b207c893127fb540dfa7f320487.jpg",
   "categorias": [
@@ -1041,6 +1041,23 @@
   "categoria_principal": "gorras"
  },
  {
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/futbol/futbol-europeo/futbol-europeo-manchester-united",
+  "nombre": "Fútbol Europeo, Manchester United",
+  "precio_proveedor": 6800,
+  "stock_disponible": true,
+  "stock_cantidad": 3,
+  "stock_ilimitado": false,
+  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/85686ff2c7deb604476c777ba0b5e45dec5273bc15c0934b8d08392fcc568da7320487.jpg",
+  "categorias": [
+   "verano",
+   "adulto",
+   "gorras",
+   "futbol",
+   "futbol-europeo"
+  ],
+  "categoria_principal": "gorras"
+ },
+ {
   "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/futbol/futbol-europeo/futbol-europeo-chelsea-2",
   "nombre": "Fútbol Europeo, Chelsea 2",
   "precio_proveedor": 6800,
@@ -1065,6 +1082,23 @@
   "stock_cantidad": 4,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/2d1eab9266c8043e2dee926ee7dea658380dcab1b890d52d7ce90d574a58373c320487.jpg",
+  "categorias": [
+   "verano",
+   "adulto",
+   "gorras",
+   "futbol",
+   "futbol-europeo"
+  ],
+  "categoria_principal": "gorras"
+ },
+ {
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/futbol/futbol-europeo/futbol-europeo-manchester-city-2",
+  "nombre": "Fútbol Europeo, Manchester City 2",
+  "precio_proveedor": 6800,
+  "stock_disponible": true,
+  "stock_cantidad": 3,
+  "stock_ilimitado": false,
+  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/42a7d82d826f5c96f8825f633b5f5356daf3bfbc1a31d60c2bfaff8b60dc5959320487.jpg",
   "categorias": [
    "verano",
    "adulto",
@@ -1283,7 +1317,7 @@
   "nombre": "Gorra Jordan Flex Aplique Chico Mod 5 - Por Mayor",
   "precio_proveedor": 7000,
   "stock_disponible": true,
-  "stock_cantidad": 12,
+  "stock_cantidad": 5,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/9c0c8ba489f277e23b5c0868d427369373fb0ffd7a136a23f8d7a1c0d7028556320487.jpg",
   "categorias": [
@@ -1333,8 +1367,8 @@
   "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/deportivas/jordan/gorra-jordan-flex-aplique-chico-mod-6-por-mayor",
   "nombre": "Gorra Jordan Flex Aplique Chico Mod 6- Por Mayor",
   "precio_proveedor": 7000,
-  "stock_disponible": true,
-  "stock_cantidad": 5,
+  "stock_disponible": false,
+  "stock_cantidad": 0,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/232fb4dba30ff3d1fc9e22ae3b31458bc14dbac17ac6a9acf949dbdd135c9cfe320487.jpg",
   "categorias": [
@@ -2148,7 +2182,7 @@
   "nombre": "LA NBA, Plana, Cerrada, Flex VERDE MANZANA c/VERDE",
   "precio_proveedor": 8000,
   "stock_disponible": true,
-  "stock_cantidad": 2,
+  "stock_cantidad": 3,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/08d2e896838c7c52767e0e7673c6b419a0254f548a9629cfedb9ae8d5527a6d3320487.jpg",
   "categorias": [
@@ -2182,7 +2216,7 @@
   "nombre": "LA NBA, Plana, Cerrada, Flex FUCSIA c/BLANCO",
   "precio_proveedor": 8000,
   "stock_disponible": true,
-  "stock_cantidad": 1,
+  "stock_cantidad": 2,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/437fd80f5fa553e36f9136fafe10218fe2ca077bfe513b065dcc9e2358a18a48320487.jpg",
   "categorias": [
@@ -2745,7 +2779,7 @@
   "nombre": "Gorra Moto Red Bull Mod 2",
   "precio_proveedor": 7500,
   "stock_disponible": true,
-  "stock_cantidad": 10,
+  "stock_cantidad": 8,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/0021d1ae32717cb6832ed939081d690435ffd82aec432cd35e31bedcfda5362d320487.jpg",
   "categorias": [
@@ -2760,8 +2794,8 @@
   "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/moto/gorra-moto-red-bull-mod-3",
   "nombre": "Gorra Moto Red Bull Mod 3",
   "precio_proveedor": 7500,
-  "stock_disponible": true,
-  "stock_cantidad": 1,
+  "stock_disponible": false,
+  "stock_cantidad": 0,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/1e8e23862898fb6e4a216673dfd8fbdb794ed1647800846b9afb30260533a090320487.jpg",
   "categorias": [
@@ -2941,8 +2975,8 @@
   "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/deportivas/baseball/baseball-mod-9",
   "nombre": "BASEBALL Mod 9",
   "precio_proveedor": 6500,
-  "stock_disponible": true,
-  "stock_cantidad": 2,
+  "stock_disponible": false,
+  "stock_cantidad": 0,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/bd10627844ab84d2eaf3e0a36906dcc1891dd38e24fea1cd478b5ad3016474c7320487.jpg",
   "categorias": [
@@ -2993,7 +3027,7 @@
   "nombre": "BASEBALL Mod 5",
   "precio_proveedor": 6500,
   "stock_disponible": true,
-  "stock_cantidad": 5,
+  "stock_cantidad": 2,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/ec00bd2011ffdc57450114f6bc79aba8982c89df10062aa72cc1e70c53558f51320487.jpg",
   "categorias": [
@@ -3010,7 +3044,7 @@
   "nombre": "BASEBALL Mod 2",
   "precio_proveedor": 6500,
   "stock_disponible": true,
-  "stock_cantidad": 4,
+  "stock_cantidad": 1,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/6b692bc571ecebc8ab003472c3593eedfbade496616f3aea86021b1477f5e07c320487.jpg",
   "categorias": [
@@ -4627,7 +4661,7 @@
   "nombre": "Gorra AFA Holográfica Plana Mod 5 - Por Mayor",
   "precio_proveedor": 8000,
   "stock_disponible": true,
-  "stock_cantidad": 2,
+  "stock_cantidad": 1,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/306de49a9f741ba0bd9bcf889398a3ccf119f90f63557fe2ab6e74a0f6853be4320487.jpg",
   "categorias": [
@@ -5484,7 +5518,7 @@
   "nombre": "Gorra WB Basket Mod 6 - Por Mayor",
   "precio_proveedor": 8000,
   "stock_disponible": true,
-  "stock_cantidad": 2,
+  "stock_cantidad": 3,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/5be1ebefb3431b39620fd1c5374dea84f8e2e8162c48f6f6510b2e6cbfb0227f320487.jpg",
   "categorias": [
@@ -6160,8 +6194,8 @@
   "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/auto/gorra-auto-bmw-mod-2-por-mayor",
   "nombre": "Gorra Auto BMW Mod 2 - Por Mayor",
   "precio_proveedor": 7500,
-  "stock_disponible": true,
-  "stock_cantidad": 2,
+  "stock_disponible": false,
+  "stock_cantidad": 0,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/48b484cb416394a7e6e06ac19943e2fd6172dec15744e99d2480b2f937ef64be320487.jpg",
   "categorias": [
@@ -6815,8 +6849,8 @@
   "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/auto/ferrari-3",
   "nombre": "FERRARI 3",
   "precio_proveedor": 7500,
-  "stock_disponible": true,
-  "stock_cantidad": 2,
+  "stock_disponible": false,
+  "stock_cantidad": 0,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/0d00314185a178c56c98bd8d8296c1e71b14f9112a32527c56aef2a44e107a26320487.jpg",
   "categorias": [
@@ -6928,7 +6962,7 @@
   "nombre": "Black Company, visera CURVA, FLEX, modelo 11",
   "precio_proveedor": 7500,
   "stock_disponible": true,
-  "stock_cantidad": 2,
+  "stock_cantidad": 1,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/d7350c91c6e923e14505e5aa324e7f5364950ced8aadb019fbab673fb9de5126320487.jpg",
   "categorias": [
@@ -7188,7 +7222,7 @@
   "nombre": "GABARDINA Infantil AZUL PETRÓLEO",
   "precio_proveedor": 4300,
   "stock_disponible": true,
-  "stock_cantidad": 8,
+  "stock_cantidad": 2,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/5c8caf33502616bd3cb0f1659d1c32fdb1aeacbfd01c324fb3e85879b7f78ccb320487.jpg",
   "categorias": [
@@ -7235,8 +7269,8 @@
   "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/infantil-bebe/gorras/gabardina/gabardina-infantil-rosa",
   "nombre": "GABARDINA Infantil ROSA",
   "precio_proveedor": 4300,
-  "stock_disponible": true,
-  "stock_cantidad": 15,
+  "stock_disponible": false,
+  "stock_cantidad": 0,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/76d9c051ce732bbd6437a7c39487df8f108abb0bebdae249f99fe202ab0dbe63320487.jpg",
   "categorias": [
@@ -7962,7 +7996,7 @@
   "nombre": "LA, Los Ángeles, CREMA c/Negro",
   "precio_proveedor": 6300,
   "stock_disponible": true,
-  "stock_cantidad": 3,
+  "stock_cantidad": 1,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/25785546ad35b2836e7764d12ec9020137b41a9afa095e60c9671979d9ee3c8d320487.jpg",
   "categorias": [
@@ -8838,7 +8872,7 @@
   "nombre": "Gorra Estilo Ciclista Nike Air Mod 64 - Por Mayor",
   "precio_proveedor": 6500,
   "stock_disponible": true,
-  "stock_cantidad": 4,
+  "stock_cantidad": 5,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/367823f846002bd09a7cc71852feffb295a793016f952e13b91a63d75929398a320487.jpg",
   "categorias": [
@@ -13131,7 +13165,7 @@
   "nombre": "Gorra Auto Volvo Mod 1 - Por Mayor",
   "precio_proveedor": 6500,
   "stock_disponible": true,
-  "stock_cantidad": 6,
+  "stock_cantidad": 5,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/7e6737444b46277930d1a1c6f8272d3d48cf8a40c024063cdca0167308fb4235320487.jpg",
   "categorias": [
@@ -13147,7 +13181,7 @@
   "nombre": "Gorra Moto Repsol Mod 2 - Por Mayor",
   "precio_proveedor": 6500,
   "stock_disponible": true,
-  "stock_cantidad": 5,
+  "stock_cantidad": 4,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/0b25591285e6fded7f1955f031b7e0b71a8f9517d1f7d134763672cec84f5d30320487.jpg",
   "categorias": [
@@ -13968,7 +14002,7 @@
   "nombre": "Plana CAMUFLADA",
   "precio_proveedor": 3255,
   "stock_disponible": true,
-  "stock_cantidad": 234,
+  "stock_cantidad": 233,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/ef302d4aef901dd698bc984e39cbb3e4281186392e0106a72156de2852c39beb320487.png",
   "categorias": [
