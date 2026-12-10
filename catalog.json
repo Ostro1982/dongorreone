@@ -84,7 +84,7 @@
   "nombre": "Gorra Fé Bordada Trucker (Mod 27) - Por Mayor",
   "precio_proveedor": 6500,
   "stock_disponible": true,
-  "stock_cantidad": 8,
+  "stock_cantidad": 6,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/c3181da4f70aec5ba5a0b016104737021cffd10fc1b7d142e3b5a820a0cd71fb320487.jpg",
   "categorias": [
@@ -100,7 +100,7 @@
   "nombre": "Gorra Fé Bordada Trucker (Mod 26) - Por Mayor",
   "precio_proveedor": 6500,
   "stock_disponible": true,
-  "stock_cantidad": 8,
+  "stock_cantidad": 6,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/e5f650c3fe1b7d5c66b9189c63c65a842c20e3c2f887b8d975141f53cfe64c8a320487.jpg",
   "categorias": [
@@ -116,7 +116,7 @@
   "nombre": "Gorra Fé Bordada Trucker (Mod 25) - Por Mayor",
   "precio_proveedor": 6500,
   "stock_disponible": true,
-  "stock_cantidad": 4,
+  "stock_cantidad": 2,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/7cd3c5deb7fe793062f9587698cac60e6e5c9a8a9f201fcfb46e872d44f60784320487.jpg",
   "categorias": [
@@ -164,7 +164,7 @@
   "nombre": "Gorra Fé Bordada Trucker (Mod 22) - Por Mayor",
   "precio_proveedor": 6500,
   "stock_disponible": true,
-  "stock_cantidad": 9,
+  "stock_cantidad": 1,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/869e8b1102306ec3c302354b556485ac4bf44b564f47e2128243ff8aa341439e320487.jpg",
   "categorias": [
@@ -180,7 +180,7 @@
   "nombre": "Gorra Fé Bordada Trucker (Mod 21) - Por Mayor",
   "precio_proveedor": 6500,
   "stock_disponible": true,
-  "stock_cantidad": 3,
+  "stock_cantidad": 1,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/f63d9bcb07c9f305a7145fea87a6981dec2555e18ac4128b3d07763a0675711d320487.jpg",
   "categorias": [
@@ -192,28 +192,11 @@
   "categoria_principal": "gorras"
  },
  {
-  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/marca-ropa-y-diseno/alo-yoga/gorra-alo-yoga-tela-sarga-verde-por-mayor",
-  "nombre": "Gorra Alo Yoga Tela Sarga Verde - Por Mayor",
-  "precio_proveedor": 7500,
-  "stock_disponible": false,
-  "stock_cantidad": 0,
-  "stock_ilimitado": false,
-  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/4c604e10c2b1e8e4fe025ae09e4ef4a804fcb2914808668a813b2657b4937a74320487.jpg",
-  "categorias": [
-   "verano",
-   "adulto",
-   "gorras",
-   "marca-ropa-y-diseno",
-   "alo-yoga"
-  ],
-  "categoria_principal": "gorras"
- },
- {
   "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/marca-ropa-y-diseno/alo-yoga/gorra-alo-yoga-tela-sarga-azul-por-mayor",
   "nombre": "Gorra Alo Yoga Tela Sarga Azul - Por Mayor",
   "precio_proveedor": 7500,
   "stock_disponible": true,
-  "stock_cantidad": 3,
+  "stock_cantidad": 6,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/cd61c130512e1cd994fdd14a256bfa22bf3b67f24d839cc02f7f866168b03d2e320487.jpg",
   "categorias": [
@@ -247,7 +230,7 @@
   "nombre": "Gorra Nike Tela Sarga Verde - Por Mayor",
   "precio_proveedor": 7500,
   "stock_disponible": true,
-  "stock_cantidad": 5,
+  "stock_cantidad": 16,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/f3e0b46e5c2f42623cfcf5efc86d980bbeaac7e495143e75bfc90a0121fdba42320487.jpg",
   "categorias": [
@@ -298,7 +281,7 @@
   "nombre": "Gorra LA Los Ángeles Tela Sarga Beige - Por Mayor",
   "precio_proveedor": 7500,
   "stock_disponible": true,
-  "stock_cantidad": 8,
+  "stock_cantidad": 11,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/bdefeb44515ecfaf0fa858a76e2259c043677542adeae690a73ae7c6f8a57a3f320487.jpg",
   "categorias": [
@@ -315,7 +298,7 @@
   "nombre": "Gorra Alpinestars Tela Sarga Verde - Por Mayor",
   "precio_proveedor": 7500,
   "stock_disponible": true,
-  "stock_cantidad": 3,
+  "stock_cantidad": 10,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/69d335b59c35a29920b42d647b1752dae4274f6a045170054a276539d6e289de320487.jpg",
   "categorias": [
@@ -332,7 +315,7 @@
   "nombre": "Gorra Alpinestars Tela Sarga Beige - Por Mayor",
   "precio_proveedor": 7500,
   "stock_disponible": true,
-  "stock_cantidad": 10,
+  "stock_cantidad": 12,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/0f398011928f1b5c5d0605d6f694ed70fd783e95111bb2a4195f9dd861b07c57320487.jpg",
   "categorias": [
@@ -365,8 +348,8 @@
   "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/moto/alpinestars/gorra-alpinestars-tela-sarga-negro-por-mayor",
   "nombre": "Gorra Alpinestars Tela Sarga Negro - Por Mayor",
   "precio_proveedor": 7500,
-  "stock_disponible": false,
-  "stock_cantidad": 0,
+  "stock_disponible": true,
+  "stock_cantidad": 1,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/39c336277f2e341035ce9fd1c80f14f4aaa5abe3bbdb1399a0319e6f2afcd6ad320487.jpg",
   "categorias": [
@@ -379,45 +362,11 @@
   "categoria_principal": "gorras"
  },
  {
-  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/marca-ropa-y-diseno/rip-curl/gorra-rip-curl-tela-sarga-verde-por-mayor",
-  "nombre": "Gorra Rip Curl Tela Sarga Verde - Por Mayor",
-  "precio_proveedor": 7500,
-  "stock_disponible": false,
-  "stock_cantidad": 0,
-  "stock_ilimitado": false,
-  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/26f6e0e00556ae95b8fbfc0a8ef8f49d4057e519fd959d07c984e00a21903616320487.jpg",
-  "categorias": [
-   "verano",
-   "adulto",
-   "gorras",
-   "marca-ropa-y-diseno",
-   "rip-curl"
-  ],
-  "categoria_principal": "gorras"
- },
- {
-  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/marca-ropa-y-diseno/rip-curl/gorra-rip-curl-tela-sarga-negro-por-mayor",
-  "nombre": "Gorra Rip Curl Tela Sarga Negro - Por Mayor",
-  "precio_proveedor": 7500,
-  "stock_disponible": false,
-  "stock_cantidad": 0,
-  "stock_ilimitado": false,
-  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/42440f65c62337ed10cc27bf6f195a114cd9508a2445f751841e3aff704c8b22320487.jpg",
-  "categorias": [
-   "verano",
-   "adulto",
-   "gorras",
-   "marca-ropa-y-diseno",
-   "rip-curl"
-  ],
-  "categoria_principal": "gorras"
- },
- {
   "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/marca-ropa-y-diseno/quiksilver/gorra-quiksilver-tela-sarga-verde-por-mayor",
   "nombre": "Gorra Quiksilver Tela Sarga Verde - Por Mayor",
   "precio_proveedor": 7500,
-  "stock_disponible": false,
-  "stock_cantidad": 0,
+  "stock_disponible": true,
+  "stock_cantidad": 1,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/103564b3dc80bd1714da8e058f6f38c8ed1f8270c1927a9a80a75f3137beb784320487.jpg",
   "categorias": [
@@ -450,8 +399,8 @@
   "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/marca-ropa-y-diseno/quiksilver/gorra-quiksilver-tela-sarga-azul-por-mayor",
   "nombre": "Gorra Quiksilver Tela Sarga Azul - Por Mayor",
   "precio_proveedor": 7500,
-  "stock_disponible": false,
-  "stock_cantidad": 0,
+  "stock_disponible": true,
+  "stock_cantidad": 14,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/6346b23bf2dfdcbd5de9a20bd3189b21f14bc556c1f0bf7541030b9cb191d6a8320487.jpg",
   "categorias": [
@@ -477,91 +426,6 @@
    "gorras",
    "marca-ropa-y-diseno",
    "quiksilver"
-  ],
-  "categoria_principal": "gorras"
- },
- {
-  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/marca-ropa-y-diseno/santa-cruz/gorra-santa-cruz-tela-sarga-verde-por-mayor",
-  "nombre": "Gorra Santa Cruz Tela Sarga Verde - Por Mayor",
-  "precio_proveedor": 7500,
-  "stock_disponible": true,
-  "stock_cantidad": 3,
-  "stock_ilimitado": false,
-  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/a1b6431684a097e363bf1864c7407f38b7a5f8e610dcc673252790a9c501124e320487.jpg",
-  "categorias": [
-   "verano",
-   "adulto",
-   "gorras",
-   "marca-ropa-y-diseno",
-   "santa-cruz"
-  ],
-  "categoria_principal": "gorras"
- },
- {
-  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/marca-ropa-y-diseno/santa-cruz/gorra-santa-cruz-tela-sarga-beige-por-mayor",
-  "nombre": "Gorra Santa Cruz Tela Sarga Beige - Por Mayor",
-  "precio_proveedor": 7500,
-  "stock_disponible": true,
-  "stock_cantidad": 5,
-  "stock_ilimitado": false,
-  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/c8ec39cccd6f1958113fcae06fffe98096302bcff42bc60600a96185560733ca320487.jpg",
-  "categorias": [
-   "verano",
-   "adulto",
-   "gorras",
-   "marca-ropa-y-diseno",
-   "santa-cruz"
-  ],
-  "categoria_principal": "gorras"
- },
- {
-  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/marca-ropa-y-diseno/santa-cruz/gorra-santa-cruz-tela-sarga-azul-por-mayor",
-  "nombre": "Gorra Santa Cruz Tela Sarga Azul - Por Mayor",
-  "precio_proveedor": 7500,
-  "stock_disponible": true,
-  "stock_cantidad": 9,
-  "stock_ilimitado": false,
-  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/5ff9e6e5cf2f8de1194a9871312b9eb868c547daf2e1d2d04980f82718223a1f320487.jpg",
-  "categorias": [
-   "verano",
-   "adulto",
-   "gorras",
-   "marca-ropa-y-diseno",
-   "santa-cruz"
-  ],
-  "categoria_principal": "gorras"
- },
- {
-  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/marca-ropa-y-diseno/santa-cruz/gorra-santa-cruz-tela-sarga-negro-por-mayor",
-  "nombre": "Gorra Santa Cruz Tela Sarga Negro - Por Mayor",
-  "precio_proveedor": 7500,
-  "stock_disponible": true,
-  "stock_cantidad": 4,
-  "stock_ilimitado": false,
-  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/2b9cf024ff6955f725cb07c041196679453569ace8cbf6ff69007aad9d4605c2320487.jpg",
-  "categorias": [
-   "verano",
-   "adulto",
-   "gorras",
-   "marca-ropa-y-diseno",
-   "santa-cruz"
-  ],
-  "categoria_principal": "gorras"
- },
- {
-  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/deportivas/nike/gorra-nike-trail-plana-pro-dri-fit-azul-por-mayor",
-  "nombre": "Gorra Nike Trail Plana Pro Dri-Fit Azul - Por Mayor",
-  "precio_proveedor": 7000,
-  "stock_disponible": false,
-  "stock_cantidad": 0,
-  "stock_ilimitado": false,
-  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/2861972dec5b059045c9a90e98f6bdddd0817ea7f18366c37fb6ba0b25742a83320487.jpg",
-  "categorias": [
-   "verano",
-   "adulto",
-   "gorras",
-   "deportivas",
-   "nike"
   ],
   "categoria_principal": "gorras"
  },
@@ -779,7 +643,7 @@
   "nombre": "Gorra Jordan Flex Aplique Chico (Mod 18) - Por Mayor",
   "precio_proveedor": 7000,
   "stock_disponible": true,
-  "stock_cantidad": 7,
+  "stock_cantidad": 15,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/9a0ca2281b2eb55fc6a237d9f51cd772544a0363714ecff73bf86e00a56c4fa0320487.jpg",
   "categorias": [
@@ -796,7 +660,7 @@
   "nombre": "Gorra Jordan Flex Aplique Chico (Mod 17) - Por Mayor",
   "precio_proveedor": 7000,
   "stock_disponible": true,
-  "stock_cantidad": 8,
+  "stock_cantidad": 15,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/304d6a3f2ba059bb8ab1de9e5c762e9bc96955f443b8e327ec40bd40d3a6f86e320487.jpg",
   "categorias": [
@@ -845,41 +709,9 @@
   "nombre": "Gorra Fé Bordada Trucker (Mod 18) - Por Mayor",
   "precio_proveedor": 6500,
   "stock_disponible": true,
-  "stock_cantidad": 7,
+  "stock_cantidad": 5,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/d797e88e9fd485c58d1ccd011e04de9df496af08db5d0e2883adcb351ee2248c320487.jpg",
-  "categorias": [
-   "verano",
-   "adulto",
-   "gorras",
-   "fe"
-  ],
-  "categoria_principal": "gorras"
- },
- {
-  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/fe/gorra-fe-bordada-trucker-mod-17-por-mayor",
-  "nombre": "Gorra Fé Bordada Trucker (Mod 17) - Por Mayor",
-  "precio_proveedor": 6500,
-  "stock_disponible": true,
-  "stock_cantidad": 2,
-  "stock_ilimitado": false,
-  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/feabdad8ed62aefd7cd40ec7347fa040088f58ed03d2718892968375a9734c2d320487.jpg",
-  "categorias": [
-   "verano",
-   "adulto",
-   "gorras",
-   "fe"
-  ],
-  "categoria_principal": "gorras"
- },
- {
-  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/fe/gorra-fe-bordada-trucker-mod-15-por-mayor",
-  "nombre": "Gorra Fé Bordada Trucker (Mod 15) - Por Mayor",
-  "precio_proveedor": 7000,
-  "stock_disponible": false,
-  "stock_cantidad": 0,
-  "stock_ilimitado": false,
-  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/9d906b30e66ab853a21dc972bd10d0f064d5510f81fbd6a46d254240dcaa42a2320487.jpg",
   "categorias": [
    "verano",
    "adulto",
@@ -987,22 +819,6 @@
   "categoria_principal": "gorras"
  },
  {
-  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/layners/gorra-layners-plana-mod-21-por-mayor",
-  "nombre": "Gorra Layner&#039;s Plana (Mod 21) - Por Mayor",
-  "precio_proveedor": 7500,
-  "stock_disponible": false,
-  "stock_cantidad": 0,
-  "stock_ilimitado": false,
-  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/5ae3ae2cdd94040e79807afc93b39f02f7d5771417944c98f237baed0496aa28320487.jpg",
-  "categorias": [
-   "verano",
-   "adulto",
-   "gorras",
-   "layners"
-  ],
-  "categoria_principal": "gorras"
- },
- {
   "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/layners/gorra-layners-plana-mod-19-por-mayor",
   "nombre": "Gorra Layner&#039;s Plana (Mod 19) - Por Mayor",
   "precio_proveedor": 7500,
@@ -1019,27 +835,11 @@
   "categoria_principal": "gorras"
  },
  {
-  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/layners/gorra-layners-plana-mod-18-por-mayor",
-  "nombre": "Gorra Layner&#039;s Plana (Mod 18) - Por Mayor",
-  "precio_proveedor": 7500,
-  "stock_disponible": false,
-  "stock_cantidad": 0,
-  "stock_ilimitado": false,
-  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/f68af4f4cbb8545c27e9148b4dcd4fae81d3beab6d678f2aefce2a4f8aa1fe28320487.jpg",
-  "categorias": [
-   "verano",
-   "adulto",
-   "gorras",
-   "layners"
-  ],
-  "categoria_principal": "gorras"
- },
- {
   "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/marca-ropa-y-diseno/rusty/gorra-rusty-tela-sarga-beige-por-mayor",
   "nombre": "Gorra Rusty Tela Sarga Beige - Por Mayor",
   "precio_proveedor": 7500,
-  "stock_disponible": false,
-  "stock_cantidad": 0,
+  "stock_disponible": true,
+  "stock_cantidad": 7,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/1cd686138eed6e8c526f45589d28f7ab9e6bcd8f6a40bb427ce81a1f836199a1320487.jpg",
   "categorias": [
@@ -1056,7 +856,7 @@
   "nombre": "Gorra Rusty Tela Sarga Azul - Por Mayor",
   "precio_proveedor": 7500,
   "stock_disponible": true,
-  "stock_cantidad": 3,
+  "stock_cantidad": 7,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/8dabab34c466e4f7bc0a02d62ed06a0b6b4dd9b373a8f3fa09480d7cf18aec2b320487.jpg",
   "categorias": [
@@ -1072,8 +872,8 @@
   "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/marca-ropa-y-diseno/rusty/gorra-rusty-tela-sarga-verde-por-mayor",
   "nombre": "Gorra Rusty Tela Sarga Verde - Por Mayor",
   "precio_proveedor": 7500,
-  "stock_disponible": false,
-  "stock_cantidad": 0,
+  "stock_disponible": true,
+  "stock_cantidad": 7,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/52f26e3b03aa8bd1f327c2ac65537e4f2cdc94900f966e653e980a4e0d1c3586320487.jpg",
   "categorias": [
@@ -1082,23 +882,6 @@
    "gorras",
    "marca-ropa-y-diseno",
    "rusty"
-  ],
-  "categoria_principal": "gorras"
- },
- {
-  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/deportivas/ny/gorra-ny-yankees-tela-sarga-negro-por-mayor",
-  "nombre": "Gorra NY Yankees Tela Sarga Negro - Por Mayor",
-  "precio_proveedor": 7500,
-  "stock_disponible": false,
-  "stock_cantidad": 0,
-  "stock_ilimitado": false,
-  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/7b66e31d312dc33803273e594a73c0b3a602c2efbe824c7fe0a3549ced657c55320487.jpg",
-  "categorias": [
-   "verano",
-   "adulto",
-   "gorras",
-   "deportivas",
-   "ny"
   ],
   "categoria_principal": "gorras"
  },
@@ -1116,40 +899,6 @@
    "gorras",
    "deportivas",
    "ny"
-  ],
-  "categoria_principal": "gorras"
- },
- {
-  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/deportivas/ny/gorra-ny-yankees-tela-sarga-marron-por-mayor",
-  "nombre": "Gorra NY Yankees Tela Sarga Marrón - Por Mayor",
-  "precio_proveedor": 7500,
-  "stock_disponible": false,
-  "stock_cantidad": 0,
-  "stock_ilimitado": false,
-  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/0ea309b823b707f3c33454db1a08e42daaa153066e6b207c893127fb540dfa7f320487.jpg",
-  "categorias": [
-   "verano",
-   "adulto",
-   "gorras",
-   "deportivas",
-   "ny"
-  ],
-  "categoria_principal": "gorras"
- },
- {
-  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/deportivas/nike/nike-semicurva-mod-1",
-  "nombre": "NIKE, Semicurva, Mod 1",
-  "precio_proveedor": 7000,
-  "stock_disponible": false,
-  "stock_cantidad": 0,
-  "stock_ilimitado": false,
-  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/3f231f80e46e3059c339aa96f4d36d834a8f36f4e79940a24636308ae7ccd7ab320487.jpg",
-  "categorias": [
-   "verano",
-   "adulto",
-   "gorras",
-   "deportivas",
-   "nike"
   ],
   "categoria_principal": "gorras"
  },
@@ -1205,23 +954,6 @@
   "categoria_principal": "gorras"
  },
  {
-  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/futbol/futbol-europeo/futbol-europeo-borussia-dortmund",
-  "nombre": "Fútbol Europeo, Borussia Dortmund",
-  "precio_proveedor": 6800,
-  "stock_disponible": false,
-  "stock_cantidad": 0,
-  "stock_ilimitado": false,
-  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/5fa8bb1cdb399eefcbf94bd97a8dd1fbc31e36fe8a2d19dac6dfdb14c5f956de320487.jpg",
-  "categorias": [
-   "verano",
-   "adulto",
-   "gorras",
-   "futbol",
-   "futbol-europeo"
-  ],
-  "categoria_principal": "gorras"
- },
- {
   "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/futbol/futbol-europeo/futbol-europeo-manchester-united",
   "nombre": "Fútbol Europeo, Manchester United",
   "precio_proveedor": 6800,
@@ -1229,23 +961,6 @@
   "stock_cantidad": 2,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/85686ff2c7deb604476c777ba0b5e45dec5273bc15c0934b8d08392fcc568da7320487.jpg",
-  "categorias": [
-   "verano",
-   "adulto",
-   "gorras",
-   "futbol",
-   "futbol-europeo"
-  ],
-  "categoria_principal": "gorras"
- },
- {
-  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/futbol/futbol-europeo/futbol-europeo-chelsea-2",
-  "nombre": "Fútbol Europeo, Chelsea 2",
-  "precio_proveedor": 6800,
-  "stock_disponible": false,
-  "stock_cantidad": 0,
-  "stock_ilimitado": false,
-  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/a13ed09cf6fc76767c0ddea01c1dfade39c0e1f0e7d6294cc8cd411d75e7614f320487.jpg",
   "categorias": [
    "verano",
    "adulto",
@@ -1528,8 +1243,8 @@
   "categoria_principal": "gorras"
  },
  {
-  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/black-company/black-company-semicurva-modelo-2",
-  "nombre": "Black Company, Semicurva modelo 2",
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/black-company/gorra-black-company-semicurva-bordada-mod-2",
+  "nombre": "Gorra Black Company Semicurva Bordada (Mod 2)",
   "precio_proveedor": 7500,
   "stock_disponible": true,
   "stock_cantidad": 1,
@@ -1544,8 +1259,8 @@
   "categoria_principal": "gorras"
  },
  {
-  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/black-company/black-company-semicurva-modelo-3",
-  "nombre": "Black Company, Semicurva modelo 3",
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/black-company/gorra-black-company-semicurva-bordada-mod-3",
+  "nombre": "Gorra Black Company Semicurva Bordada (Mod 3)",
   "precio_proveedor": 7500,
   "stock_disponible": true,
   "stock_cantidad": 2,
@@ -1560,8 +1275,8 @@
   "categoria_principal": "gorras"
  },
  {
-  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/black-company/black-company-semicurva-modelo-4",
-  "nombre": "Black Company, Semicurva modelo 4",
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/black-company/gorra-black-company-semicurva-bordada-mod-4",
+  "nombre": "Gorra Black Company Semicurva Bordada (Mod 4)",
   "precio_proveedor": 7500,
   "stock_disponible": true,
   "stock_cantidad": 3,
@@ -1576,8 +1291,8 @@
   "categoria_principal": "gorras"
  },
  {
-  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/black-company/black-company-semicurva-modelo-5",
-  "nombre": "Black Company, Semicurva modelo 5",
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/black-company/gorra-black-company-semicurva-bordada-mod-5",
+  "nombre": "Gorra Black Company Semicurva Bordada (Mod 5)",
   "precio_proveedor": 7500,
   "stock_disponible": true,
   "stock_cantidad": 1,
@@ -1592,8 +1307,8 @@
   "categoria_principal": "gorras"
  },
  {
-  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/black-company/black-company-semicurva-modelo-6",
-  "nombre": "Black Company, Semicurva modelo 6",
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/black-company/gorra-black-company-semicurva-bordada-mod-6",
+  "nombre": "Gorra Black Company Semicurva Bordada (Mod 6)",
   "precio_proveedor": 7500,
   "stock_disponible": true,
   "stock_cantidad": 4,
@@ -1608,8 +1323,8 @@
   "categoria_principal": "gorras"
  },
  {
-  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/black-company/black-company-semicurva-modelo-7",
-  "nombre": "Black Company, Semicurva modelo 7",
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/black-company/gorra-black-company-semicurva-bordada-mod-7",
+  "nombre": "Gorra Black Company Semicurva Bordada (Mod 7)",
   "precio_proveedor": 7500,
   "stock_disponible": true,
   "stock_cantidad": 3,
@@ -1624,8 +1339,8 @@
   "categoria_principal": "gorras"
  },
  {
-  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/black-company/black-company-semicurva-modelo-8",
-  "nombre": "Black Company, Semicurva modelo 8",
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/black-company/gorra-black-company-semicurva-bordada-mod-8",
+  "nombre": "Gorra Black Company Semicurva Bordada (Mod 8)",
   "precio_proveedor": 7500,
   "stock_disponible": true,
   "stock_cantidad": 5,
@@ -1640,8 +1355,8 @@
   "categoria_principal": "gorras"
  },
  {
-  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/black-company/black-company-semicurva-modelo-9",
-  "nombre": "Black Company, Semicurva modelo 9",
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/black-company/gorra-black-company-semicurva-bordada-mod-9",
+  "nombre": "Gorra Black Company Semicurva Bordada (Mod 9)",
   "precio_proveedor": 7500,
   "stock_disponible": true,
   "stock_cantidad": 2,
@@ -1656,8 +1371,8 @@
   "categoria_principal": "gorras"
  },
  {
-  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/black-company/black-company-semicurva-modelo-10",
-  "nombre": "Black Company, Semicurva modelo 10",
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/black-company/gorra-black-company-semicurva-bordada-mod-10",
+  "nombre": "Gorra Black Company Semicurva Bordada (Mod 10)",
   "precio_proveedor": 7500,
   "stock_disponible": true,
   "stock_cantidad": 3,
@@ -1672,8 +1387,8 @@
   "categoria_principal": "gorras"
  },
  {
-  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/black-company/black-company-semicurva-modelo-11",
-  "nombre": "Black Company, Semicurva modelo 11",
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/black-company/gorra-black-company-semicurva-bordada-mod-11",
+  "nombre": "Gorra Black Company Semicurva Bordada (Mod 11)",
   "precio_proveedor": 7500,
   "stock_disponible": true,
   "stock_cantidad": 4,
@@ -1688,8 +1403,8 @@
   "categoria_principal": "gorras"
  },
  {
-  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/black-company/black-company-semicurva-modelo-12",
-  "nombre": "Black Company, Semicurva modelo 12",
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/black-company/gorra-black-company-semicurva-bordada-mod-12",
+  "nombre": "Gorra Black Company Semicurva Bordada (Mod 12)",
   "precio_proveedor": 7500,
   "stock_disponible": true,
   "stock_cantidad": 5,
@@ -1704,8 +1419,8 @@
   "categoria_principal": "gorras"
  },
  {
-  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/black-company/black-company-semicurva-modelo-13",
-  "nombre": "Black Company, Semicurva modelo 13",
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/black-company/gorra-black-company-semicurva-bordada-mod-13",
+  "nombre": "Gorra Black Company Semicurva Bordada (Mod 13)",
   "precio_proveedor": 7500,
   "stock_disponible": true,
   "stock_cantidad": 5,
@@ -1720,8 +1435,8 @@
   "categoria_principal": "gorras"
  },
  {
-  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/black-company/black-company-semicurva-modelo-14",
-  "nombre": "Black Company, Semicurva modelo 14",
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/black-company/gorra-black-company-semicurva-bordada-mod-14",
+  "nombre": "Gorra Black Company Semicurva Bordada (Mod 14)",
   "precio_proveedor": 7500,
   "stock_disponible": true,
   "stock_cantidad": 4,
@@ -1736,8 +1451,8 @@
   "categoria_principal": "gorras"
  },
  {
-  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/black-company/black-company-semicurva-modelo-16",
-  "nombre": "Black Company, Semicurva modelo 16",
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/black-company/gorra-black-company-semicurva-bordada-mod-16",
+  "nombre": "Gorra Black Company Semicurva Bordada (Mod 16)",
   "precio_proveedor": 7500,
   "stock_disponible": true,
   "stock_cantidad": 5,
@@ -1752,8 +1467,8 @@
   "categoria_principal": "gorras"
  },
  {
-  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/black-company/black-company-semicurva-modelo-17",
-  "nombre": "Black Company, Semicurva modelo 17",
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/black-company/gorra-black-company-semicurva-bordada-mod-17",
+  "nombre": "Gorra Black Company Semicurva Bordada (Mod 17)",
   "precio_proveedor": 7500,
   "stock_disponible": true,
   "stock_cantidad": 5,
@@ -1768,8 +1483,8 @@
   "categoria_principal": "gorras"
  },
  {
-  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/black-company/black-company-semicurva-modelo-18",
-  "nombre": "Black Company, Semicurva modelo 18",
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/black-company/gorra-black-company-semicurva-bordada-mod-18",
+  "nombre": "Gorra Black Company Semicurva Bordada (Mod 18)",
   "precio_proveedor": 7500,
   "stock_disponible": true,
   "stock_cantidad": 4,
@@ -1784,8 +1499,8 @@
   "categoria_principal": "gorras"
  },
  {
-  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/black-company/black-company-semicurva-modelo-19",
-  "nombre": "Black Company, Semicurva modelo 19",
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/black-company/gorra-black-company-semicurva-bordada-mod-19",
+  "nombre": "Gorra Black Company Semicurva Bordada (Mod 19)",
   "precio_proveedor": 7500,
   "stock_disponible": true,
   "stock_cantidad": 5,
@@ -1800,8 +1515,8 @@
   "categoria_principal": "gorras"
  },
  {
-  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/black-company/black-company-semicurva-modelo-20",
-  "nombre": "Black Company, Semicurva modelo 20",
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/black-company/gorra-black-company-semicurva-bordada-mod-20",
+  "nombre": "Gorra Black Company Semicurva Bordada (Mod 20)",
   "precio_proveedor": 7500,
   "stock_disponible": true,
   "stock_cantidad": 5,
@@ -1816,8 +1531,8 @@
   "categoria_principal": "gorras"
  },
  {
-  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/black-company/black-company-semicurva-modelo-21",
-  "nombre": "Black Company, Semicurva modelo 21",
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/black-company/gorra-black-company-semicurva-bordada-mod-21",
+  "nombre": "Gorra Black Company Semicurva Bordada (Mod 21)",
   "precio_proveedor": 7500,
   "stock_disponible": true,
   "stock_cantidad": 4,
@@ -1832,8 +1547,8 @@
   "categoria_principal": "gorras"
  },
  {
-  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/black-company/black-company-semicurva-modelo-22",
-  "nombre": "Black Company, Semicurva modelo 22",
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/black-company/gorra-black-company-semicurva-bordada-mod-22",
+  "nombre": "Gorra Black Company Semicurva Bordada (Mod 22)",
   "precio_proveedor": 7500,
   "stock_disponible": true,
   "stock_cantidad": 2,
@@ -1848,8 +1563,8 @@
   "categoria_principal": "gorras"
  },
  {
-  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/black-company/black-company-semicurva-modelo-24",
-  "nombre": "Black Company, Semicurva modelo 24",
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/black-company/gorra-black-company-semicurva-bordada-mod-24",
+  "nombre": "Gorra Black Company Semicurva Bordada (Mod 24)",
   "precio_proveedor": 7500,
   "stock_disponible": true,
   "stock_cantidad": 5,
@@ -1864,8 +1579,8 @@
   "categoria_principal": "gorras"
  },
  {
-  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/black-company/black-company-semicurva-modelo-25",
-  "nombre": "Black Company, Semicurva modelo 25",
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/black-company/gorra-black-company-semicurva-bordada-mod-25",
+  "nombre": "Gorra Black Company Semicurva Bordada (Mod 25)",
   "precio_proveedor": 7500,
   "stock_disponible": true,
   "stock_cantidad": 4,
@@ -1880,8 +1595,8 @@
   "categoria_principal": "gorras"
  },
  {
-  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/black-company/black-company-semicurva-modelo-26",
-  "nombre": "Black Company, Semicurva modelo 26",
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/black-company/gorra-black-company-semicurva-bordada-mod-26",
+  "nombre": "Gorra Black Company Semicurva Bordada (Mod 26)",
   "precio_proveedor": 7500,
   "stock_disponible": true,
   "stock_cantidad": 1,
@@ -1896,8 +1611,8 @@
   "categoria_principal": "gorras"
  },
  {
-  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/black-company/black-company-semicurva-modelo-28",
-  "nombre": "Black Company, Semicurva modelo 28",
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/black-company/gorra-black-company-semicurva-bordada-mod-28",
+  "nombre": "Gorra Black Company Semicurva Bordada (Mod 28)",
   "precio_proveedor": 7500,
   "stock_disponible": true,
   "stock_cantidad": 5,
@@ -1912,8 +1627,8 @@
   "categoria_principal": "gorras"
  },
  {
-  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/black-company/black-company-semicurva-modelo-29",
-  "nombre": "Black Company, Semicurva modelo 29",
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/black-company/gorra-black-company-semicurva-bordada-mod-29",
+  "nombre": "Gorra Black Company Semicurva Bordada (Mod 29)",
   "precio_proveedor": 7500,
   "stock_disponible": true,
   "stock_cantidad": 5,
@@ -1928,8 +1643,8 @@
   "categoria_principal": "gorras"
  },
  {
-  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/black-company/black-company-semicurva-modelo-30",
-  "nombre": "Black Company, Semicurva modelo 30",
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/black-company/gorra-black-company-semicurva-bordada-mod-30",
+  "nombre": "Gorra Black Company Semicurva Bordada (Mod 30)",
   "precio_proveedor": 7500,
   "stock_disponible": true,
   "stock_cantidad": 4,
@@ -1976,22 +1691,6 @@
   "categoria_principal": "gorras"
  },
  {
-  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/fe/gorra-fe-bordada-trucker-mod-10-por-mayor",
-  "nombre": "Gorra Fé Bordada Trucker (Mod 10) - Por Mayor",
-  "precio_proveedor": 7000,
-  "stock_disponible": false,
-  "stock_cantidad": 0,
-  "stock_ilimitado": false,
-  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/d647b26ec348368cfb565c3d9b8a87fd417fe9177f088e648aee02fa06daa6ce320487.jpg",
-  "categorias": [
-   "verano",
-   "adulto",
-   "gorras",
-   "fe"
-  ],
-  "categoria_principal": "gorras"
- },
- {
   "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/fe/gorra-fe-bordada-trucker-mod-9-por-mayor",
   "nombre": "Gorra Fé Bordada Trucker (Mod 9) - Por Mayor",
   "precio_proveedor": 700,
@@ -2012,7 +1711,7 @@
   "nombre": "Gorra Fé Bordada Trucker (Mod 8) - Por Mayor",
   "precio_proveedor": 7000,
   "stock_disponible": true,
-  "stock_cantidad": 5,
+  "stock_cantidad": 2,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/92c702905f76a3889ed74c49cf65942776d1b9781897ee2e5b4f6e1d31fcf450320487.jpg",
   "categorias": [
@@ -2031,22 +1730,6 @@
   "stock_cantidad": 6,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/7e377deebdb046e6c7d1f208f920fe6bbb09ed60830889a6828d77491d858054320487.jpg",
-  "categorias": [
-   "verano",
-   "adulto",
-   "gorras",
-   "fe"
-  ],
-  "categoria_principal": "gorras"
- },
- {
-  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/fe/gorra-fe-bordada-trucker-mod-6-por-mayor",
-  "nombre": "Gorra Fé Bordada Trucker (Mod 6) - Por Mayor",
-  "precio_proveedor": 7000,
-  "stock_disponible": false,
-  "stock_cantidad": 0,
-  "stock_ilimitado": false,
-  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/5a48fa11a521570a90bb348a7c3d3895bbfabc228bc2a0c52f2cd1b685b14ec2320487.jpg",
   "categorias": [
    "verano",
    "adulto",
@@ -2108,25 +1791,9 @@
   "nombre": "Gorra Fé Bordada Trucker (Mod 2) - Por Mayor",
   "precio_proveedor": 7000,
   "stock_disponible": true,
-  "stock_cantidad": 5,
+  "stock_cantidad": 3,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/b222ed4cfa4a97bb448f6d10304fab9428dacef26b6eabb6a9764fc82f9971c3320487.jpg",
-  "categorias": [
-   "verano",
-   "adulto",
-   "gorras",
-   "fe"
-  ],
-  "categoria_principal": "gorras"
- },
- {
-  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/fe/gorra-fe-bordada-trucker-mod-1-por-mayor",
-  "nombre": "Gorra Fé Bordada Trucker (Mod 1) - Por Mayor",
-  "precio_proveedor": 7000,
-  "stock_disponible": false,
-  "stock_cantidad": 0,
-  "stock_ilimitado": false,
-  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/5d3a5bbdf0a163e160c05276ce194edcb4df14e569beba0ae3cf84d62cf1d28b320487.jpg",
   "categorias": [
    "verano",
    "adulto",
@@ -2627,7 +2294,7 @@
   "nombre": "PLANA, Corte Japonés, Aerobill NEGRO",
   "precio_proveedor": 7000,
   "stock_disponible": true,
-  "stock_cantidad": 3,
+  "stock_cantidad": 6,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/0b8f66d60af1bdbea0b37eb79e97a6f903a5cb29d8b3bc13c55c64fc6448e2dd320487.jpg",
   "categorias": [
@@ -2643,7 +2310,7 @@
   "nombre": "PLANA, Corte Japonés, Aerobill BLANCO",
   "precio_proveedor": 7000,
   "stock_disponible": true,
-  "stock_cantidad": 3,
+  "stock_cantidad": 7,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/d980f1e16535fc3dc5a5949657486e496b0ed852caf98f885639c1295fa3d0c1320487.jpg",
   "categorias": [
@@ -7206,8 +6873,8 @@
   "categoria_principal": "gorras"
  },
  {
-  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/black-company/black-company-visera-curva-flex-modelo-19",
-  "nombre": "Black Company, visera CURVA, FLEX, modelo 19",
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/black-company/gorra-black-company-curva-flex-bordada-mod-19-por-mayor",
+  "nombre": "Gorra Black Company Curva Flex Bordada (Mod 19) - Por Mayor",
   "precio_proveedor": 7500,
   "stock_disponible": true,
   "stock_cantidad": 2,
@@ -7222,8 +6889,8 @@
   "categoria_principal": "gorras"
  },
  {
-  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/black-company/black-company-visera-curva-flex-modelo-15",
-  "nombre": "Black Company, visera CURVA, FLEX, modelo 15",
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/black-company/gorra-black-company-curva-flex-bordada-mod-15-por-mayor",
+  "nombre": "Gorra Black Company Curva Flex Bordada (Mod 15) - Por Mayor",
   "precio_proveedor": 7500,
   "stock_disponible": true,
   "stock_cantidad": 11,
@@ -7238,8 +6905,8 @@
   "categoria_principal": "gorras"
  },
  {
-  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/black-company/black-company-visera-curva-flex-modelo-11",
-  "nombre": "Black Company, visera CURVA, FLEX, modelo 11",
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/black-company/gorra-black-company-curva-flex-bordada-mod-11-por-mayor",
+  "nombre": "Gorra Black Company Curva Flex Bordada (Mod 11) - Por Mayor",
   "precio_proveedor": 7500,
   "stock_disponible": true,
   "stock_cantidad": 1,
@@ -7254,8 +6921,8 @@
   "categoria_principal": "gorras"
  },
  {
-  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/black-company/black-company-visera-curva-flex-modelo-10",
-  "nombre": "Black Company, visera CURVA, FLEX, modelo 10",
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/black-company/gorra-black-company-curva-flex-bordada-mod-10-por-mayor",
+  "nombre": "Gorra Black Company Curva Flex Bordada (Mod 10) - Por Mayor",
   "precio_proveedor": 7500,
   "stock_disponible": true,
   "stock_cantidad": 2,
@@ -7374,7 +7041,7 @@
   "nombre": "VINTAGE Infantil FUCSIA",
   "precio_proveedor": 3900,
   "stock_disponible": true,
-  "stock_cantidad": 5,
+  "stock_cantidad": 4,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/7682c5bea1114a2ee365d4dbd5f6ada3f21972d6ca8be6eee99062e9a42f4fec320487.jpg",
   "categorias": [
@@ -7390,7 +7057,7 @@
   "nombre": "VINTAGE Infantil ROSA",
   "precio_proveedor": 3900,
   "stock_disponible": true,
-  "stock_cantidad": 3,
+  "stock_cantidad": 1,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/3565072eb2ab6937f5595995d16a63d3e86aa139feca1f57be6dd3acde451316320487.jpg",
   "categorias": [
@@ -7421,8 +7088,8 @@
   "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/infantil-bebe/gorras/vintage/vintage-infantil-marron",
   "nombre": "VINTAGE Infantil MARRÓN",
   "precio_proveedor": 3900,
-  "stock_disponible": true,
-  "stock_cantidad": 1,
+  "stock_disponible": false,
+  "stock_cantidad": 0,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/69f61cc9237931f51f27999b7062a1f2d72832fe7e7c5e7228d760700c91d48d320487.jpg",
   "categorias": [
@@ -8390,7 +8057,7 @@
   "nombre": "Gorra Vintage Pardo Lisa Desgastada - Por Mayor",
   "precio_proveedor": 3600,
   "stock_disponible": true,
-  "stock_cantidad": 280,
+  "stock_cantidad": 277,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/86261d508418ada3aa851fa9712d5acc3cd7d78d2f76664fbea35278e3215798320487.jpg",
   "categorias": [
@@ -11794,7 +11461,7 @@
   "nombre": "Gorra Vintage Beige Lisa Desgastada - Por Mayor",
   "precio_proveedor": 3600,
   "stock_disponible": true,
-  "stock_cantidad": 20,
+  "stock_cantidad": 17,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/20281930791ae94d18e58af2c11d6498d1a0b9a08e9d51116ec495effc146d25320487.jpg",
   "categorias": [
@@ -13493,7 +13160,7 @@
   "nombre": "Gorra Vintage Bordó Lisa Desgastada - Por Mayor",
   "precio_proveedor": 3600,
   "stock_disponible": true,
-  "stock_cantidad": 17,
+  "stock_cantidad": 13,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/b78161f45a5e870c0e3ff52d64d77d18415ce0bb98272256aa847127d0745890320487.jpg",
   "categorias": [
@@ -13509,7 +13176,7 @@
   "nombre": "Gorra Vintage Marrón Lisa Desgastada - Por Mayor",
   "precio_proveedor": 3600,
   "stock_disponible": true,
-  "stock_cantidad": 239,
+  "stock_cantidad": 235,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/726bc0f703d4fe9aada354d6e41332fcacc842e7c13c81f81ea8eb526ce382fe320487.jpg",
   "categorias": [
@@ -13541,7 +13208,7 @@
   "nombre": "Gorra Vintage Mostaza Lisa Desgastada - Por Mayor",
   "precio_proveedor": 3600,
   "stock_disponible": true,
-  "stock_cantidad": 441,
+  "stock_cantidad": 439,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/a70ccd9b8a22f9e3094bf138c420bf681fed1f5be49f54f0d80e1d5a27e2fbc6320487.jpg",
   "categorias": [
@@ -13557,7 +13224,7 @@
   "nombre": "Gorra Vintage Naranja Lisa Desgastada - Por Mayor",
   "precio_proveedor": 3600,
   "stock_disponible": true,
-  "stock_cantidad": 24,
+  "stock_cantidad": 23,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/2aae7ddd2018a82e2550e3d308cb3ef6f8c0e3b991a3fa06ee798c1f539fff11320487.jpg",
   "categorias": [
@@ -13589,7 +13256,7 @@
   "nombre": "Gorra Vintage Verde Lisa Desgastada - Por Mayor",
   "precio_proveedor": 3600,
   "stock_disponible": true,
-  "stock_cantidad": 1006,
+  "stock_cantidad": 1004,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/207f06e32e65c5127c3c99edb1c255ffb2e8c7de13209ded67c00d7713fbb909320487.jpg",
   "categorias": [
@@ -13605,7 +13272,7 @@
   "nombre": "Gorra Vintage Verde Pasto Lisa Desgastada - Por Mayor",
   "precio_proveedor": 3600,
   "stock_disponible": true,
-  "stock_cantidad": 176,
+  "stock_cantidad": 172,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/5c1e6d0de0528ee17acf2b9ccaee08563ee051ec267b310f7b14a9fedee9f2b6320487.jpg",
   "categorias": [
@@ -13637,7 +13304,7 @@
   "nombre": "Gorra Vintage Turquesa Lisa Desgastada - Por Mayor",
   "precio_proveedor": 3600,
   "stock_disponible": true,
-  "stock_cantidad": 20,
+  "stock_cantidad": 18,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/3b1ef702a37d4ef5bdd0b454fa109dbde0343dd4c3dcf031f2d5cd5ba8aaca85320487.jpg",
   "categorias": [
@@ -13669,7 +13336,7 @@
   "nombre": "Gorra Vintage Azul Marino Lisa Desgastada - Por Mayor",
   "precio_proveedor": 3600,
   "stock_disponible": true,
-  "stock_cantidad": 18,
+  "stock_cantidad": 12,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/6b9dae47041348092dfe4b0013b492feba4d001bf9bba33dce7bce61ca67ff02320487.jpg",
   "categorias": [
@@ -13701,7 +13368,7 @@
   "nombre": "Gorra Vintage Negro Lisa Desgastada - Por Mayor",
   "precio_proveedor": 3600,
   "stock_disponible": true,
-  "stock_cantidad": 17,
+  "stock_cantidad": 12,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/5bb77d78274c051f1b388826d1b9aa33c68a5b4fbcf3aa925c8e726d33751d9d320487.jpg",
   "categorias": [
