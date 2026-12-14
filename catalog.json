@@ -340,7 +340,7 @@
   "nombre": "Gorra Fé Bordada Trucker (Mod 28) - Por Mayor",
   "precio_proveedor": 6500,
   "stock_disponible": true,
-  "stock_cantidad": 9,
+  "stock_cantidad": 7,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/ad6543c62600e1af7f41f5d719377fb70a8158dac26285e979feebfada06e1fa320487.jpg",
   "categorias": [
@@ -356,7 +356,7 @@
   "nombre": "Gorra Fé Bordada Trucker (Mod 27) - Por Mayor",
   "precio_proveedor": 6500,
   "stock_disponible": true,
-  "stock_cantidad": 7,
+  "stock_cantidad": 6,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/c3181da4f70aec5ba5a0b016104737021cffd10fc1b7d142e3b5a820a0cd71fb320487.jpg",
   "categorias": [
@@ -372,7 +372,7 @@
   "nombre": "Gorra Fé Bordada Trucker (Mod 26) - Por Mayor",
   "precio_proveedor": 6500,
   "stock_disponible": true,
-  "stock_cantidad": 7,
+  "stock_cantidad": 6,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/e5f650c3fe1b7d5c66b9189c63c65a842c20e3c2f887b8d975141f53cfe64c8a320487.jpg",
   "categorias": [
@@ -387,8 +387,8 @@
   "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/fe/gorra-fe-bordada-trucker-mod-25-por-mayor",
   "nombre": "Gorra Fé Bordada Trucker (Mod 25) - Por Mayor",
   "precio_proveedor": 6500,
-  "stock_disponible": true,
-  "stock_cantidad": 1,
+  "stock_disponible": false,
+  "stock_cantidad": 0,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/7cd3c5deb7fe793062f9587698cac60e6e5c9a8a9f201fcfb46e872d44f60784320487.jpg",
   "categorias": [
@@ -901,7 +901,7 @@
   "nombre": "Gorra Fé Bordada Trucker (Mod 20) - Por Mayor",
   "precio_proveedor": 6500,
   "stock_disponible": true,
-  "stock_cantidad": 8,
+  "stock_cantidad": 7,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/81040caf61cc7efd1b5b5ed4bdba9f26067a0c0b331c223cfdbe1fa195f2dcb6320487.jpg",
   "categorias": [
@@ -917,7 +917,7 @@
   "nombre": "Gorra Fé Bordada Trucker (Mod 19) - Por Mayor",
   "precio_proveedor": 6500,
   "stock_disponible": true,
-  "stock_cantidad": 3,
+  "stock_cantidad": 2,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/e53c5782d10e80a7656c6cd28e706e1cfe4bbb696c617de3f165d54610a96314320487.jpg",
   "categorias": [
@@ -933,7 +933,7 @@
   "nombre": "Gorra Fé Bordada Trucker (Mod 18) - Por Mayor",
   "precio_proveedor": 6500,
   "stock_disponible": true,
-  "stock_cantidad": 4,
+  "stock_cantidad": 3,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/d797e88e9fd485c58d1ccd011e04de9df496af08db5d0e2883adcb351ee2248c320487.jpg",
   "categorias": [
@@ -949,7 +949,7 @@
   "nombre": "Gorra Fé Bordada Trucker (Mod 14) - Por Mayor",
   "precio_proveedor": 7000,
   "stock_disponible": true,
-  "stock_cantidad": 4,
+  "stock_cantidad": 3,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/a951479bb4ce4f84080dc76d6a3e9dc493178b5e9c24e62c9b0a26186ff1325b320487.jpg",
   "categorias": [
@@ -1870,7 +1870,7 @@
   "nombre": "Gorra Fé Bordada Trucker (Mod 11) - Por Mayor",
   "precio_proveedor": 7000,
   "stock_disponible": true,
-  "stock_cantidad": 2,
+  "stock_cantidad": 1,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/ada7a3051cc40386f8b369ef4189fd673fb3dc61d6c447dd9faaeaf56e277db7320487.jpg",
   "categorias": [
@@ -1950,7 +1950,7 @@
   "nombre": "Gorra Fé Bordada Trucker (Mod 2) - Por Mayor",
   "precio_proveedor": 7000,
   "stock_disponible": true,
-  "stock_cantidad": 2,
+  "stock_cantidad": 1,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/b222ed4cfa4a97bb448f6d10304fab9428dacef26b6eabb6a9764fc82f9971c3320487.jpg",
   "categorias": [
