@@ -1,5 +1,394 @@
 [
  {
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/marca-ropa-y-diseno/dc/gorra-dc-tela-sarga-verde-por-mayor",
+  "nombre": "Gorra DC Tela Sarga Verde - Por Mayor",
+  "precio_proveedor": 7500,
+  "stock_disponible": true,
+  "stock_cantidad": 5,
+  "stock_ilimitado": false,
+  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/8c8b9e6b3c7819eee05c81e9404be18ade16cfbb7d5cd6b055309a67545aa167320487.jpg",
+  "categorias": [
+   "verano",
+   "adulto",
+   "gorras",
+   "marca-ropa-y-diseno",
+   "dc"
+  ],
+  "categoria_principal": "gorras"
+ },
+ {
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/marca-ropa-y-diseno/gorra-dc-tela-sarga-azul-por-mayor",
+  "nombre": "Gorra DC Tela Sarga Azul - Por Mayor",
+  "precio_proveedor": 7500,
+  "stock_disponible": true,
+  "stock_cantidad": 5,
+  "stock_ilimitado": false,
+  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/16588817813eb23da69cb478955e59f634da18b8f87a41c2154ebe81ee99362d320487.jpg",
+  "categorias": [
+   "verano",
+   "adulto",
+   "gorras",
+   "marca-ropa-y-diseno"
+  ],
+  "categoria_principal": "gorras"
+ },
+ {
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/marca-ropa-y-diseno/billabong/gorra-billabong-tela-sarga-negro-por-mayor",
+  "nombre": "Gorra Billabong Tela Sarga Negro - Por Mayor",
+  "precio_proveedor": 7500,
+  "stock_disponible": true,
+  "stock_cantidad": 5,
+  "stock_ilimitado": false,
+  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/98053135bfc8d946235c0984f339593c2d09f92f4f661de32c2e5deb50c3e5b9320487.jpg",
+  "categorias": [
+   "verano",
+   "adulto",
+   "gorras",
+   "marca-ropa-y-diseno",
+   "billabong"
+  ],
+  "categoria_principal": "gorras"
+ },
+ {
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/marca-ropa-y-diseno/billabong/gorra-billabong-tela-sarga-verde-por-mayor",
+  "nombre": "Gorra Billabong Tela Sarga Verde - Por Mayor",
+  "precio_proveedor": 7500,
+  "stock_disponible": true,
+  "stock_cantidad": 5,
+  "stock_ilimitado": false,
+  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/6158440ef5a75c46776b261d7caea3fedecbaadc58905b6fd7abfd19f5870c66320487.jpg",
+  "categorias": [
+   "verano",
+   "adulto",
+   "gorras",
+   "marca-ropa-y-diseno",
+   "billabong"
+  ],
+  "categoria_principal": "gorras"
+ },
+ {
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/marca-ropa-y-diseno/billabong/gorra-billabong-tela-sarga-azul-por-mayor",
+  "nombre": "Gorra Billabong Tela Sarga Azul - Por Mayor",
+  "precio_proveedor": 7500,
+  "stock_disponible": true,
+  "stock_cantidad": 5,
+  "stock_ilimitado": false,
+  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/13be2566536a7f39fc4d4f0a89055032a7e84e2ce23a8a2b56edccc5e11ad2cd320487.jpg",
+  "categorias": [
+   "verano",
+   "adulto",
+   "gorras",
+   "marca-ropa-y-diseno",
+   "billabong"
+  ],
+  "categoria_principal": "gorras"
+ },
+ {
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/marca-ropa-y-diseno/gorra-billabong-tela-sarga-beige-por-mayor",
+  "nombre": "Gorra Billabong Tela Sarga Beige - Por Mayor",
+  "precio_proveedor": 7500,
+  "stock_disponible": true,
+  "stock_cantidad": 1,
+  "stock_ilimitado": false,
+  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/4ae23dcce098d3bdc59051718e7a823ba974983e078a6a60b4aab2223cfc2a96320487.jpg",
+  "categorias": [
+   "verano",
+   "adulto",
+   "gorras",
+   "marca-ropa-y-diseno"
+  ],
+  "categoria_principal": "gorras"
+ },
+ {
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/marca-ropa-y-diseno/quiksilver/gorra-quiksilver-tela-sarga-celeste-por-mayor",
+  "nombre": "Gorra Quiksilver Tela Sarga Celeste - Por Mayor",
+  "precio_proveedor": 7500,
+  "stock_disponible": true,
+  "stock_cantidad": 1,
+  "stock_ilimitado": false,
+  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/27473a240c18fbe120acddda32c92f7e95c45451a0d914743cf2186e142540f5320487.jpg",
+  "categorias": [
+   "verano",
+   "adulto",
+   "gorras",
+   "marca-ropa-y-diseno",
+   "quiksilver"
+  ],
+  "categoria_principal": "gorras"
+ },
+ {
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/deportivas/ny/gorra-ny-yankees-tela-sarga-beige-por-mayor",
+  "nombre": "Gorra NY Yankees Tela Sarga Beige - Por Mayor",
+  "precio_proveedor": 7500,
+  "stock_disponible": true,
+  "stock_cantidad": 1,
+  "stock_ilimitado": false,
+  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/41bd77a4d9ebf32f48155c68a2d75c26cce5dc0c951cfab81ef574427e0b67ac320487.jpg",
+  "categorias": [
+   "verano",
+   "adulto",
+   "gorras",
+   "deportivas",
+   "ny"
+  ],
+  "categoria_principal": "gorras"
+ },
+ {
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/deportivas/la/gorra-la-los-angeles-tela-sarga-verde-por-mayor",
+  "nombre": "Gorra LA Los Ángeles Tela Sarga Verde - Por Mayor",
+  "precio_proveedor": 7500,
+  "stock_disponible": true,
+  "stock_cantidad": 10,
+  "stock_ilimitado": false,
+  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/6af9cafc76c954be4dbb5774009448eebb9e74b8a372fef0f8ded493866b5395320487.jpg",
+  "categorias": [
+   "verano",
+   "adulto",
+   "gorras",
+   "deportivas",
+   "la"
+  ],
+  "categoria_principal": "gorras"
+ },
+ {
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/marca-ropa-y-diseno/champion/gorra-champion-gabardina-curva-hebilla-mod-14",
+  "nombre": "Gorra Champion Gabardina Curva Hebilla (Mod 14)",
+  "precio_proveedor": 6500,
+  "stock_disponible": true,
+  "stock_cantidad": 5,
+  "stock_ilimitado": false,
+  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/dceb6ea7db9d50b05c4bd0b6f8bd758980626cc70e1a02af97a819b21c0bf97a320487.jpg",
+  "categorias": [
+   "verano",
+   "adulto",
+   "gorras",
+   "marca-ropa-y-diseno",
+   "champion"
+  ],
+  "categoria_principal": "gorras"
+ },
+ {
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/marca-ropa-y-diseno/champion/gorra-champion-gabardina-curva-hebilla-mod-13",
+  "nombre": "Gorra Champion Gabardina Curva Hebilla (Mod 13)",
+  "precio_proveedor": 6500,
+  "stock_disponible": true,
+  "stock_cantidad": 5,
+  "stock_ilimitado": false,
+  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/a0046b7f15f206c84c831b2351adb1bdea96f7e72a524e405a0ee2ca69906ccf320487.jpg",
+  "categorias": [
+   "verano",
+   "adulto",
+   "gorras",
+   "marca-ropa-y-diseno",
+   "champion"
+  ],
+  "categoria_principal": "gorras"
+ },
+ {
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/marca-ropa-y-diseno/champion/gorra-champion-gabardina-curva-hebilla-mod-12",
+  "nombre": "Gorra Champion Gabardina Curva Hebilla (Mod 12)",
+  "precio_proveedor": 6500,
+  "stock_disponible": true,
+  "stock_cantidad": 5,
+  "stock_ilimitado": false,
+  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/d3c9fc535a4ee34e3e485550c3c93f86bbe36935f205bbd1dd9b6fef2e557402320487.jpg",
+  "categorias": [
+   "verano",
+   "adulto",
+   "gorras",
+   "marca-ropa-y-diseno",
+   "champion"
+  ],
+  "categoria_principal": "gorras"
+ },
+ {
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/marca-ropa-y-diseno/champion/gorra-champion-gabardina-curva-hebilla-mod-11",
+  "nombre": "Gorra Champion Gabardina Curva Hebilla (Mod 11)",
+  "precio_proveedor": 6500,
+  "stock_disponible": true,
+  "stock_cantidad": 5,
+  "stock_ilimitado": false,
+  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/2831ebfad9c08b6f7d395179cef6998242b5cf90ef0afe422a3f4c5023947b42320487.jpg",
+  "categorias": [
+   "verano",
+   "adulto",
+   "gorras",
+   "marca-ropa-y-diseno",
+   "champion"
+  ],
+  "categoria_principal": "gorras"
+ },
+ {
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/marca-ropa-y-diseno/champion/gorra-champion-gabardina-curva-hebilla-mod-10",
+  "nombre": "Gorra Champion Gabardina Curva Hebilla (Mod 10)",
+  "precio_proveedor": 6500,
+  "stock_disponible": true,
+  "stock_cantidad": 5,
+  "stock_ilimitado": false,
+  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/6fe1f21ca5a944d2a7d21482a996880a027361690ce3577496524f415712519f320487.jpg",
+  "categorias": [
+   "verano",
+   "adulto",
+   "gorras",
+   "marca-ropa-y-diseno",
+   "champion"
+  ],
+  "categoria_principal": "gorras"
+ },
+ {
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/marca-ropa-y-diseno/champion/gorra-champion-gabardina-curva-hebilla-mod-9",
+  "nombre": "Gorra Champion Gabardina Curva Hebilla (Mod 9)",
+  "precio_proveedor": 6500,
+  "stock_disponible": true,
+  "stock_cantidad": 5,
+  "stock_ilimitado": false,
+  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/f7ccff4b1d81b75329dfa9c875d9c175d5a3542d20968315f6641bd6c827f3f4320487.jpg",
+  "categorias": [
+   "verano",
+   "adulto",
+   "gorras",
+   "marca-ropa-y-diseno",
+   "champion"
+  ],
+  "categoria_principal": "gorras"
+ },
+ {
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/marca-ropa-y-diseno/champion/gorra-champion-gabardina-curva-hebilla-mod-8",
+  "nombre": "Gorra Champion Gabardina Curva Hebilla (Mod 8)",
+  "precio_proveedor": 6500,
+  "stock_disponible": true,
+  "stock_cantidad": 5,
+  "stock_ilimitado": false,
+  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/0aa407de7ffe7b2bde797d9421f3ceab5ca010ef4d255a7153a4702ac8a6d1e0320487.jpg",
+  "categorias": [
+   "verano",
+   "adulto",
+   "gorras",
+   "marca-ropa-y-diseno",
+   "champion"
+  ],
+  "categoria_principal": "gorras"
+ },
+ {
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/marca-ropa-y-diseno/champion/gorra-champion-gabardina-curva-hebilla-mod-7",
+  "nombre": "Gorra Champion Gabardina Curva Hebilla (Mod 7)",
+  "precio_proveedor": 6500,
+  "stock_disponible": true,
+  "stock_cantidad": 5,
+  "stock_ilimitado": false,
+  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/d03d4430e6ae5abcd9504e90e2bea98993d33b09ae8c95970736ac2186d87952320487.jpg",
+  "categorias": [
+   "verano",
+   "adulto",
+   "gorras",
+   "marca-ropa-y-diseno",
+   "champion"
+  ],
+  "categoria_principal": "gorras"
+ },
+ {
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/marca-ropa-y-diseno/champion/gorra-champion-gabardina-curva-hebilla-mod-6",
+  "nombre": "Gorra Champion Gabardina Curva Hebilla (Mod 6)",
+  "precio_proveedor": 6500,
+  "stock_disponible": true,
+  "stock_cantidad": 5,
+  "stock_ilimitado": false,
+  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/61a9ac2d22c1da38b7a63892070f355c35e499b777e1d6b99081a00175089fb5320487.jpg",
+  "categorias": [
+   "verano",
+   "adulto",
+   "gorras",
+   "marca-ropa-y-diseno",
+   "champion"
+  ],
+  "categoria_principal": "gorras"
+ },
+ {
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/marca-ropa-y-diseno/champion/gorra-champion-gabardina-curva-hebilla-mod-5",
+  "nombre": "Gorra Champion Gabardina Curva Hebilla (Mod 5)",
+  "precio_proveedor": 6500,
+  "stock_disponible": true,
+  "stock_cantidad": 5,
+  "stock_ilimitado": false,
+  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/2be50d4170cf3da6b6e550cd09c1fa5d50b17c2dc843f756ff87d82199ad12bd320487.jpg",
+  "categorias": [
+   "verano",
+   "adulto",
+   "gorras",
+   "marca-ropa-y-diseno",
+   "champion"
+  ],
+  "categoria_principal": "gorras"
+ },
+ {
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/marca-ropa-y-diseno/champion/gorra-champion-gabardina-curva-hebilla-mod-4",
+  "nombre": "Gorra Champion Gabardina Curva Hebilla (Mod 4)",
+  "precio_proveedor": 6500,
+  "stock_disponible": true,
+  "stock_cantidad": 5,
+  "stock_ilimitado": false,
+  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/c36f59d413bd217a3ff13dd48910ecc82833a5c2b82a56d29f465a39abf0ec73320487.jpg",
+  "categorias": [
+   "verano",
+   "adulto",
+   "gorras",
+   "marca-ropa-y-diseno",
+   "champion"
+  ],
+  "categoria_principal": "gorras"
+ },
+ {
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/marca-ropa-y-diseno/champion/gorra-champion-gabardina-curva-hebilla-mod-3",
+  "nombre": "Gorra Champion Gabardina Curva Hebilla (Mod 3)",
+  "precio_proveedor": 6500,
+  "stock_disponible": true,
+  "stock_cantidad": 5,
+  "stock_ilimitado": false,
+  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/fbef1193e1026198f7bea877023bbec3cf942c2a0a16eaf025fab2c10c2aefd0320487.jpg",
+  "categorias": [
+   "verano",
+   "adulto",
+   "gorras",
+   "marca-ropa-y-diseno",
+   "champion"
+  ],
+  "categoria_principal": "gorras"
+ },
+ {
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/marca-ropa-y-diseno/champion/gorra-champion-gabardina-curva-hebilla-mod-2",
+  "nombre": "Gorra Champion Gabardina Curva Hebilla (Mod 2)",
+  "precio_proveedor": 6500,
+  "stock_disponible": true,
+  "stock_cantidad": 5,
+  "stock_ilimitado": false,
+  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/c93146a74ffd446e32eaf606027a559a671ece20f4e5c70ee8461588e47c69f8320487.jpg",
+  "categorias": [
+   "verano",
+   "adulto",
+   "gorras",
+   "marca-ropa-y-diseno",
+   "champion"
+  ],
+  "categoria_principal": "gorras"
+ },
+ {
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/marca-ropa-y-diseno/champion/gorra-champion-gabardina-curva-hebilla-mod-1",
+  "nombre": "Gorra Champion Gabardina Curva Hebilla (Mod 1)",
+  "precio_proveedor": 6500,
+  "stock_disponible": true,
+  "stock_cantidad": 5,
+  "stock_ilimitado": false,
+  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/424e65bac832a3a04a72da00f285b5c15140bde149244712bbbcce2391d1e08e320487.jpg",
+  "categorias": [
+   "verano",
+   "adulto",
+   "gorras",
+   "marca-ropa-y-diseno",
+   "champion"
+  ],
+  "categoria_principal": "gorras"
+ },
+ {
   "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/infantil-bebe/gorras/vintage/gorra-vintage-infantil-mostaza",
   "nombre": "Gorra Vintage Infantil Mostaza",
   "precio_proveedor": 3900,
@@ -340,7 +729,7 @@
   "nombre": "Gorra Fé Bordada Trucker (Mod 28) - Por Mayor",
   "precio_proveedor": 6500,
   "stock_disponible": true,
-  "stock_cantidad": 7,
+  "stock_cantidad": 8,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/ad6543c62600e1af7f41f5d719377fb70a8158dac26285e979feebfada06e1fa320487.jpg",
   "categorias": [
@@ -356,7 +745,7 @@
   "nombre": "Gorra Fé Bordada Trucker (Mod 27) - Por Mayor",
   "precio_proveedor": 6500,
   "stock_disponible": true,
-  "stock_cantidad": 6,
+  "stock_cantidad": 1,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/c3181da4f70aec5ba5a0b016104737021cffd10fc1b7d142e3b5a820a0cd71fb320487.jpg",
   "categorias": [
@@ -437,7 +826,7 @@
   "nombre": "Gorra Alo Yoga Tela Sarga Beige - Por Mayor",
   "precio_proveedor": 7500,
   "stock_disponible": true,
-  "stock_cantidad": 1,
+  "stock_cantidad": 2,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/8eb417da18692bdf382a4dd4f17e50f984c723c817e338a7b458be8653011df2320487.jpg",
   "categorias": [
@@ -1097,7 +1486,7 @@
   "nombre": "Gorra Rusty Tela Sarga Verde - Por Mayor",
   "precio_proveedor": 7500,
   "stock_disponible": true,
-  "stock_cantidad": 7,
+  "stock_cantidad": 8,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/52f26e3b03aa8bd1f327c2ac65537e4f2cdc94900f966e653e980a4e0d1c3586320487.jpg",
   "categorias": [
@@ -1106,6 +1495,40 @@
    "gorras",
    "marca-ropa-y-diseno",
    "rusty"
+  ],
+  "categoria_principal": "gorras"
+ },
+ {
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/deportivas/ny/gorra-ny-yankees-tela-sarga-gris-por-mayor",
+  "nombre": "Gorra NY Yankees Tela Sarga Gris - Por Mayor",
+  "precio_proveedor": 7500,
+  "stock_disponible": true,
+  "stock_cantidad": 1,
+  "stock_ilimitado": false,
+  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/a0109055e6d904850a43e4f5479992bf6548713de103371cc4dd167eeae8eaf0320487.jpg",
+  "categorias": [
+   "verano",
+   "adulto",
+   "gorras",
+   "deportivas",
+   "ny"
+  ],
+  "categoria_principal": "gorras"
+ },
+ {
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/deportivas/ny/gorra-ny-yankees-tela-sarga-celeste-por-mayor",
+  "nombre": "Gorra NY Yankees Tela Sarga Celeste - Por Mayor",
+  "precio_proveedor": 7500,
+  "stock_disponible": true,
+  "stock_cantidad": 1,
+  "stock_ilimitado": false,
+  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/06c9d9303236ba33ed9936c29df739a0decfa0f8a5c5be4cdbfc91231d6ab35b320487.jpg",
+  "categorias": [
+   "verano",
+   "adulto",
+   "gorras",
+   "deportivas",
+   "ny"
   ],
   "categoria_principal": "gorras"
  },
@@ -1853,8 +2276,8 @@
   "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/fe/gorra-fe-bordada-trucker-mod-12-por-mayor",
   "nombre": "Gorra Fé Bordada Trucker (Mod 12) - Por Mayor",
   "precio_proveedor": 7000,
-  "stock_disponible": true,
-  "stock_cantidad": 5,
+  "stock_disponible": false,
+  "stock_cantidad": 0,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/95a0065924adff3f367ffb67cc3e4e22e8ceefa014fd307f924a7a66f4bee6bc320487.jpg",
   "categorias": [
@@ -1886,7 +2309,7 @@
   "nombre": "Gorra Fé Bordada Trucker (Mod 8) - Por Mayor",
   "precio_proveedor": 7000,
   "stock_disponible": true,
-  "stock_cantidad": 1,
+  "stock_cantidad": 2,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/92c702905f76a3889ed74c49cf65942776d1b9781897ee2e5b4f6e1d31fcf450320487.jpg",
   "categorias": [
@@ -2286,7 +2709,7 @@
   "nombre": "Gorra Made In Mato Bordada Trucker (Mod 4) - Por Mayor",
   "precio_proveedor": 6800,
   "stock_disponible": true,
-  "stock_cantidad": 8,
+  "stock_cantidad": 3,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/682067512a315406b4fec37f58ca55b956c0229450832f18ac502ef6f9e6560b320487.jpg",
   "categorias": [
@@ -2452,8 +2875,8 @@
   "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/planas/plana-corte-japones-aerobill-negro",
   "nombre": "PLANA, Corte Japonés, Aerobill NEGRO",
   "precio_proveedor": 7000,
-  "stock_disponible": true,
-  "stock_cantidad": 5,
+  "stock_disponible": false,
+  "stock_cantidad": 0,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/0b8f66d60af1bdbea0b37eb79e97a6f903a5cb29d8b3bc13c55c64fc6448e2dd320487.jpg",
   "categorias": [
@@ -2469,7 +2892,7 @@
   "nombre": "PLANA, Corte Japonés, Aerobill BLANCO",
   "precio_proveedor": 7000,
   "stock_disponible": true,
-  "stock_cantidad": 7,
+  "stock_cantidad": 2,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/d980f1e16535fc3dc5a5949657486e496b0ed852caf98f885639c1295fa3d0c1320487.jpg",
   "categorias": [
@@ -2485,7 +2908,7 @@
   "nombre": "PLANA, Corte Japonés, Aerobill CELESTE",
   "precio_proveedor": 7000,
   "stock_disponible": true,
-  "stock_cantidad": 7,
+  "stock_cantidad": 2,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/6255d3214266fe7616e2cefb08d21d3257985a9cb5814d92d085c7d70ea73f4c320487.jpg",
   "categorias": [
@@ -2618,7 +3041,7 @@
   "nombre": "TRUCKER Gamuza/Eco-Cuero TERRACOTA",
   "precio_proveedor": 5500,
   "stock_disponible": true,
-  "stock_cantidad": 9,
+  "stock_cantidad": 4,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/204a9d48f50cfa9223f7f156abc556a63457dea9aaacca93dedd8f72581908de320487.jpg",
   "categorias": [
@@ -2730,7 +3153,7 @@
   "nombre": "Poliéster Lisa, 5 Paneles, con Velcro NEGRO",
   "precio_proveedor": 2625,
   "stock_disponible": true,
-  "stock_cantidad": 1,
+  "stock_cantidad": 5,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/a0c31ba2873a55db536b23c461899c8171294f0e6dc46125fdb7037513168779320487.png",
   "categorias": [
@@ -3538,7 +3961,7 @@
   "nombre": "LACOSTE, Ripstop, Mod 4",
   "precio_proveedor": 6500,
   "stock_disponible": true,
-  "stock_cantidad": 1,
+  "stock_cantidad": 2,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/9613b195130d2af796837e43f8eafd7cac33795ef96142122e6b71147846fde8320487.jpg",
   "categorias": [
@@ -5748,7 +6171,7 @@
   "nombre": "NBA, Plana, Cerrada (4 bordados) Mod. 14",
   "precio_proveedor": 8000,
   "stock_disponible": true,
-  "stock_cantidad": 1,
+  "stock_cantidad": 3,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/53e5c597dbd4da2f52fe752aa4ce8dd274362e67ed5a950da606e7686ee13c15320487.jpg",
   "categorias": [
@@ -5875,6 +6298,22 @@
    "gorras",
    "deportivas",
    "la"
+  ],
+  "categoria_principal": "gorras"
+ },
+ {
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/holograficas/ny-holografica-plana-modelo-25",
+  "nombre": "NY Holográfica Plana, Modelo 25",
+  "precio_proveedor": 8000,
+  "stock_disponible": true,
+  "stock_cantidad": 2,
+  "stock_ilimitado": false,
+  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/56bcc11c96beb5cab8251a8661ec8fc66c1e6f9e4f2e1e8f30ef12e53d1d8e35320487.jpg",
+  "categorias": [
+   "verano",
+   "adulto",
+   "gorras",
+   "holograficas"
   ],
   "categoria_principal": "gorras"
  },
@@ -6412,6 +6851,22 @@
    "adulto",
    "gorras",
    "moto"
+  ],
+  "categoria_principal": "gorras"
+ },
+ {
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/holograficas/celtics-holografica-plana-modelo-23",
+  "nombre": "CELTICS Holográfica Plana, Modelo 23",
+  "precio_proveedor": 8000,
+  "stock_disponible": true,
+  "stock_cantidad": 1,
+  "stock_ilimitado": false,
+  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/d5fdf6667a96d9d89e918da39cc40c36bcbd9677867a44f10783a35139154d19320487.jpg",
+  "categorias": [
+   "verano",
+   "adulto",
+   "gorras",
+   "holograficas"
   ],
   "categoria_principal": "gorras"
  },
@@ -12597,6 +13052,22 @@
    "gorras",
    "futbol",
    "rosario-central"
+  ],
+  "categoria_principal": "gorras"
+ },
+ {
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/cerradas-atras/cerrada-atras-visera-plana-lakers-nba",
+  "nombre": "CERRADA Atrás, visera PLANA, LAKERS NBA",
+  "precio_proveedor": 6930,
+  "stock_disponible": true,
+  "stock_cantidad": 4,
+  "stock_ilimitado": false,
+  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/8332a9e0e81fc1d0cc6af40f3fc4af5a3e2db634575dbdde7bb366d6a1bf17e6320487.jpg",
+  "categorias": [
+   "verano",
+   "adulto",
+   "gorras",
+   "cerradas-atras"
   ],
   "categoria_principal": "gorras"
  },
