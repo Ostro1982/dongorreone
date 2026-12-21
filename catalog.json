@@ -1,5 +1,22 @@
 [
  {
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/deportivas/la/gorra-la-new-era-curva-gabardina-bordada-mod-9-por-mayor",
+  "nombre": "Gorra LA New Era Curva Gabardina Bordada (Mod 9) - Por Mayor",
+  "precio_proveedor": 6500,
+  "stock_disponible": true,
+  "stock_cantidad": 4,
+  "stock_ilimitado": false,
+  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/75d49712f86242a9bd1f6b0aa8a03d577eebd022c8fb1728b87ce45a549cd319320487.jpg",
+  "categorias": [
+   "verano",
+   "adulto",
+   "gorras",
+   "deportivas",
+   "la"
+  ],
+  "categoria_principal": "gorras"
+ },
+ {
   "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/deportivas/adidas/gorra-adidas-gabardina-bordado-mod-21-por-mayor",
   "nombre": "Gorra Adidas Gabardina Bordado (Mod 21) - Por Mayor",
   "precio_proveedor": 6500,
@@ -344,7 +361,7 @@
   "nombre": "Gorra NY NBA Plana Cerrada Flex (Mod 4) - Por Mayor",
   "precio_proveedor": 8000,
   "stock_disponible": true,
-  "stock_cantidad": 5,
+  "stock_cantidad": 4,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/6d4977fef703b1dcf19affe6d836b9b0897b2001af0a650e4c264c4489043434320487.jpg",
   "categorias": [
@@ -361,7 +378,7 @@
   "nombre": "Gorra NY NBA Plana Cerrada Flex (Mod 3) - Por Mayor",
   "precio_proveedor": 8000,
   "stock_disponible": true,
-  "stock_cantidad": 4,
+  "stock_cantidad": 2,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/435ac9d2f60a1d842ae4fb92b7b1fccef0a042928fffebc313a974c46232d0a6320487.jpg",
   "categorias": [
@@ -378,7 +395,7 @@
   "nombre": "Gorra NY NBA Plana Cerrada Flex (Mod 2) - Por Mayor",
   "precio_proveedor": 8000,
   "stock_disponible": true,
-  "stock_cantidad": 5,
+  "stock_cantidad": 4,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/ac240c5a149b1b37d17f234eb39c437bb6808dd71de4d9291577063eb5d6818c320487.jpg",
   "categorias": [
@@ -429,7 +446,7 @@
   "nombre": "Gorra NY Baseball Plana Cerrada Flex  (Mod 1) - Por Mayor",
   "precio_proveedor": 8000,
   "stock_disponible": true,
-  "stock_cantidad": 5,
+  "stock_cantidad": 3,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/66d44b8258abdd51a617305ef5e417fb7178111a22f1551871acc4990a5ee3fc320487.jpg",
   "categorias": [
@@ -446,7 +463,7 @@
   "nombre": "Gorra LA New Era Curva Gabardina Bordada (Mod 8) - Por Mayor",
   "precio_proveedor": 6500,
   "stock_disponible": true,
-  "stock_cantidad": 4,
+  "stock_cantidad": 2,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/d90a44a66fbc62cfc078a69922135156d20d813460727f075540d081cee3aff9320487.jpg",
   "categorias": [
@@ -514,7 +531,7 @@
   "nombre": "Gorra LA New Era Curva Gabardina Bordada (Mod 4) - Por Mayor",
   "precio_proveedor": 6500,
   "stock_disponible": true,
-  "stock_cantidad": 5,
+  "stock_cantidad": 4,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/7f861997f54a28da6bc89d5e77a40b71dc91997e272b1a6ff114af94c2afcd6a320487.jpg",
   "categorias": [
@@ -567,7 +584,7 @@
   "stock_disponible": true,
   "stock_cantidad": 5,
   "stock_ilimitado": false,
-  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/ab715f4b2ae9995de493dab1a19e0f3091873467fc5e9499dbb0808444b9baea320487.jpg",
+  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/321d814299c149c720ba25c8c7ebedc6a56d78d3ce310043d696c536ada419ef320487.jpg",
   "categorias": [
    "verano",
    "adulto",
@@ -785,8 +802,8 @@
   "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/marca-ropa-y-diseno/billabong/gorra-billabong-tela-sarga-negro-por-mayor",
   "nombre": "Gorra Billabong Tela Sarga Negro - Por Mayor",
   "precio_proveedor": 7500,
-  "stock_disponible": true,
-  "stock_cantidad": 1,
+  "stock_disponible": false,
+  "stock_cantidad": 0,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/7d27d751850ed4fe94726d4c2330177a443a73c4c735fa8ac798236323814091320487.jpg",
   "categorias": [
@@ -837,7 +854,7 @@
   "nombre": "Gorra LA Los Ángeles Tela Sarga Verde - Por Mayor",
   "precio_proveedor": 7500,
   "stock_disponible": true,
-  "stock_cantidad": 10,
+  "stock_cantidad": 9,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/6a6bd6de66a0d425a947c25bd61a64ff56e50610229a08ef71d1d9517ed4fd4f320487.jpg",
   "categorias": [
@@ -888,7 +905,7 @@
   "nombre": "Gorra Champion Gabardina Curva Hebilla (Mod 12) - Por Mayor",
   "precio_proveedor": 6500,
   "stock_disponible": true,
-  "stock_cantidad": 3,
+  "stock_cantidad": 2,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/39893ff9dd79bfc2790f7c7f31eeed516012a6f40fe68359166a861c2292fc11320487.jpg",
   "categorias": [
@@ -939,7 +956,7 @@
   "nombre": "Gorra Champion Gabardina Curva Hebilla (Mod 9) - Por Mayor",
   "precio_proveedor": 6500,
   "stock_disponible": true,
-  "stock_cantidad": 3,
+  "stock_cantidad": 2,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/d44808c24ffa0152fb22ba675834c9cf8309d6ac8d8b8e3d4bbbc0ed54779f63320487.jpg",
   "categorias": [
@@ -956,7 +973,7 @@
   "nombre": "Gorra Champion Gabardina Curva Hebilla (Mod 8) - Por Mayor",
   "precio_proveedor": 6500,
   "stock_disponible": true,
-  "stock_cantidad": 3,
+  "stock_cantidad": 2,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/15d0cd999cd2363222094ee52bbd559395091f37fb22c74337a48961221bacd4320487.jpg",
   "categorias": [
@@ -1139,8 +1156,8 @@
   "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/black-company/gorra-black-company-curva-tela-terciopelo-mod-7-por-mayor",
   "nombre": "Gorra Black Company Curva Tela Terciopelo (Mod 7) - Por Mayor",
   "precio_proveedor": 7500,
-  "stock_disponible": true,
-  "stock_cantidad": 1,
+  "stock_disponible": false,
+  "stock_cantidad": 0,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/74edf59b1c17e33af02e2feeb006be5bb02b548ed5d726c872efd9d48a69d0a7320487.jpg",
   "categorias": [
@@ -1155,8 +1172,8 @@
   "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/black-company/gorra-black-company-curva-tela-terciopelo-mod-1-por-mayor",
   "nombre": "Gorra Black Company Curva Tela Terciopelo (Mod 1) - Por Mayor",
   "precio_proveedor": 7500,
-  "stock_disponible": true,
-  "stock_cantidad": 1,
+  "stock_disponible": false,
+  "stock_cantidad": 0,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/cf92b9d324ae08d63780eae7f5b762554d00e4cf68c6b748e48563dbe31d76d0320487.jpg",
   "categorias": [
@@ -1172,7 +1189,7 @@
   "nombre": "Gorra Black Company Curva Flex Bordada (Mod 21) - Por Mayor",
   "precio_proveedor": 7500,
   "stock_disponible": true,
-  "stock_cantidad": 3,
+  "stock_cantidad": 1,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/af48ca7479131e651808570d6a511be7126247ae168bdbdb6a89abed6cdc8ae1320487.jpg",
   "categorias": [
@@ -1252,7 +1269,7 @@
   "nombre": "Gorra Fé Bordada Trucker (Mod 28) - Por Mayor",
   "precio_proveedor": 6500,
   "stock_disponible": true,
-  "stock_cantidad": 5,
+  "stock_cantidad": 1,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/ad6543c62600e1af7f41f5d719377fb70a8158dac26285e979feebfada06e1fa320487.jpg",
   "categorias": [
@@ -1268,7 +1285,7 @@
   "nombre": "Gorra Fé Bordada Trucker (Mod 26) - Por Mayor",
   "precio_proveedor": 6500,
   "stock_disponible": true,
-  "stock_cantidad": 6,
+  "stock_cantidad": 3,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/e5f650c3fe1b7d5c66b9189c63c65a842c20e3c2f887b8d975141f53cfe64c8a320487.jpg",
   "categorias": [
@@ -1318,7 +1335,7 @@
   "nombre": "Gorra Nike Tela Sarga Verde - Por Mayor",
   "precio_proveedor": 7500,
   "stock_disponible": true,
-  "stock_cantidad": 11,
+  "stock_cantidad": 10,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/f3e0b46e5c2f42623cfcf5efc86d980bbeaac7e495143e75bfc90a0121fdba42320487.jpg",
   "categorias": [
@@ -1352,7 +1369,7 @@
   "nombre": "Gorra Nike Tela Sarga Azul - Por Mayor",
   "precio_proveedor": 7500,
   "stock_disponible": true,
-  "stock_cantidad": 3,
+  "stock_cantidad": 2,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/bdb66ee3639cbeda56bb2b81fad25481b22c4e5ae7d3cba5ebacafba961bf4de320487.jpg",
   "categorias": [
@@ -1403,7 +1420,7 @@
   "nombre": "Gorra Alpinestars Tela Sarga Verde - Por Mayor",
   "precio_proveedor": 7500,
   "stock_disponible": true,
-  "stock_cantidad": 8,
+  "stock_cantidad": 5,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/69d335b59c35a29920b42d647b1752dae4274f6a045170054a276539d6e289de320487.jpg",
   "categorias": [
@@ -1420,7 +1437,7 @@
   "nombre": "Gorra Alpinestars Tela Sarga Beige - Por Mayor",
   "precio_proveedor": 7500,
   "stock_disponible": true,
-  "stock_cantidad": 12,
+  "stock_cantidad": 10,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/0f398011928f1b5c5d0605d6f694ed70fd783e95111bb2a4195f9dd861b07c57320487.jpg",
   "categorias": [
@@ -1437,7 +1454,7 @@
   "nombre": "Gorra Alpinestars Tela Sarga Azul - Por Mayor",
   "precio_proveedor": 7500,
   "stock_disponible": true,
-  "stock_cantidad": 8,
+  "stock_cantidad": 6,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/acdfa5adc3c20c9c8ba11db2e0bf292140a4f70ebf76c85f2db568fb65ac4b8a320487.jpg",
   "categorias": [
@@ -1632,7 +1649,7 @@
   "nombre": "Gorra Jordan Flex Aplique Chico (Mod 18) - Por Mayor",
   "precio_proveedor": 7000,
   "stock_disponible": true,
-  "stock_cantidad": 10,
+  "stock_cantidad": 2,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/9a0ca2281b2eb55fc6a237d9f51cd772544a0363714ecff73bf86e00a56c4fa0320487.jpg",
   "categorias": [
@@ -1666,7 +1683,7 @@
   "nombre": "Gorra Fé Bordada Trucker (Mod 20) - Por Mayor",
   "precio_proveedor": 6500,
   "stock_disponible": true,
-  "stock_cantidad": 4,
+  "stock_cantidad": 2,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/81040caf61cc7efd1b5b5ed4bdba9f26067a0c0b331c223cfdbe1fa195f2dcb6320487.jpg",
   "categorias": [
@@ -1681,8 +1698,8 @@
   "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/fe/gorra-fe-bordada-trucker-mod-19-por-mayor",
   "nombre": "Gorra Fé Bordada Trucker (Mod 19) - Por Mayor",
   "precio_proveedor": 6500,
-  "stock_disponible": true,
-  "stock_cantidad": 1,
+  "stock_disponible": false,
+  "stock_cantidad": 0,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/e53c5782d10e80a7656c6cd28e706e1cfe4bbb696c617de3f165d54610a96314320487.jpg",
   "categorias": [
@@ -1697,8 +1714,8 @@
   "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/fe/gorra-fe-bordada-trucker-mod-16-por-mayor",
   "nombre": "Gorra Fé Bordada Trucker (Mod 16) - Por Mayor",
   "precio_proveedor": 6500,
-  "stock_disponible": true,
-  "stock_cantidad": 1,
+  "stock_disponible": false,
+  "stock_cantidad": 0,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/e04f7d3d393fc931574d372a6e62758e5d2b7e9362cd937fbf9a1e83d2708316320487.jpg",
   "categorias": [
@@ -1713,8 +1730,8 @@
   "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/fe/gorra-fe-bordada-trucker-mod-13-por-mayor",
   "nombre": "Gorra Fé Bordada Trucker (Mod 13) - Por Mayor",
   "precio_proveedor": 7000,
-  "stock_disponible": true,
-  "stock_cantidad": 1,
+  "stock_disponible": false,
+  "stock_cantidad": 0,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/3dfcab68c6ce1820a2cc983dbd712dd2982ac0883513fb937b42d6064e736c59320487.jpg",
   "categorias": [
@@ -1780,7 +1797,7 @@
   "nombre": "Gorra Layner&#039;s Plana Bordado (Mod 33) - Por Mayor",
   "precio_proveedor": 7500,
   "stock_disponible": true,
-  "stock_cantidad": 6,
+  "stock_cantidad": 5,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/38a88a49b5cdb30d7c3a7120cfd20c1db087603a5d25bdb9ca25416c3531909c320487.jpg",
   "categorias": [
@@ -1860,7 +1877,7 @@
   "nombre": "Gorra Layner&#039;s Plana Bordado (Mod 28) - Por Mayor",
   "precio_proveedor": 7500,
   "stock_disponible": true,
-  "stock_cantidad": 5,
+  "stock_cantidad": 4,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/ec5d127f90bd7890979702faccb0122266dd140cf991e4207a128ad5a02bb5cc320487.jpg",
   "categorias": [
@@ -2084,7 +2101,7 @@
   "nombre": "Gorra Layner&#039;s Plana Bordado (Mod 14) - Por Mayor",
   "precio_proveedor": 7500,
   "stock_disponible": true,
-  "stock_cantidad": 10,
+  "stock_cantidad": 8,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/9eab63dba10aa2d4a6b0b119b5a88f6794b483573b568a442837d63b8ae8b7b7320487.jpg",
   "categorias": [
@@ -2453,28 +2470,11 @@
   "categoria_principal": "gorras"
  },
  {
-  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/deportivas/jordan/gorra-jordan-flex-aplique-chico-mod-9-por-mayor",
-  "nombre": "Gorra Jordan Flex Aplique Chico (Mod 9) - Por Mayor",
-  "precio_proveedor": 7000,
-  "stock_disponible": true,
-  "stock_cantidad": 1,
-  "stock_ilimitado": false,
-  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/ac1f2f305d763d8e8f5bcab6395cc64fd7799c345c868efbc61c34794a437437320487.jpg",
-  "categorias": [
-   "verano",
-   "adulto",
-   "gorras",
-   "deportivas",
-   "jordan"
-  ],
-  "categoria_principal": "gorras"
- },
- {
   "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/deportivas/jordan/gorra-jordan-flex-aplique-chico-mod-8-por-mayor",
   "nombre": "Gorra Jordan Flex Aplique Chico (Mod 8) - Por Mayor",
   "precio_proveedor": 7000,
   "stock_disponible": true,
-  "stock_cantidad": 6,
+  "stock_cantidad": 2,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/f00dc0e3f4018a0afe59a2f95b3b65027ca5fcd8ee8f85a1e6ca8b6fd0907452320487.jpg",
   "categorias": [
@@ -2508,7 +2508,7 @@
   "nombre": "Gorra Jordan Flex Aplique Chico (Mod 2) - Por Mayor",
   "precio_proveedor": 7000,
   "stock_disponible": true,
-  "stock_cantidad": 14,
+  "stock_cantidad": 7,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/1d11568096a084ef7b70268524b3a69433aceec6dfca76c6e678662e0b539268320487.jpg",
   "categorias": [
@@ -2556,8 +2556,8 @@
   "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/black-company/gorra-black-company-semicurva-bordada-mod-4",
   "nombre": "Gorra Black Company Semicurva Bordada (Mod 4)",
   "precio_proveedor": 7500,
-  "stock_disponible": true,
-  "stock_cantidad": 2,
+  "stock_disponible": false,
+  "stock_cantidad": 0,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/a81bc3eb685d6aff8abfc7006031b6f4e5bc45a49d45cfc1c715066971ae7256320487.jpg",
   "categorias": [
@@ -2733,7 +2733,7 @@
   "nombre": "Gorra Black Company Semicurva Bordada (Mod 17)",
   "precio_proveedor": 7500,
   "stock_disponible": true,
-  "stock_cantidad": 5,
+  "stock_cantidad": 4,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/5548e25736db0a5b1ea3cc10b78aac159050dfdcf9976b3ca2e2ccf45390a713320487.jpg",
   "categorias": [
@@ -2829,7 +2829,7 @@
   "nombre": "Gorra Black Company Semicurva Bordada (Mod 24)",
   "precio_proveedor": 7500,
   "stock_disponible": true,
-  "stock_cantidad": 5,
+  "stock_cantidad": 4,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/f756511774f55090f8a8e8e86be09bfaa34b3338c04bd98897c5c87a81079a02320487.jpg",
   "categorias": [
@@ -2924,8 +2924,8 @@
   "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/fe/gorra-fe-bordada-trucker-mod-7-por-mayor",
   "nombre": "Gorra Fé Bordada Trucker (Mod 7) - Por Mayor",
   "precio_proveedor": 7000,
-  "stock_disponible": true,
-  "stock_cantidad": 2,
+  "stock_disponible": false,
+  "stock_cantidad": 0,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/7e377deebdb046e6c7d1f208f920fe6bbb09ed60830889a6828d77491d858054320487.jpg",
   "categorias": [
@@ -3101,7 +3101,7 @@
   "nombre": "Gorra Made In Mato Bordada Trucker (Mod 14) - Por Mayor",
   "precio_proveedor": 6800,
   "stock_disponible": true,
-  "stock_cantidad": 4,
+  "stock_cantidad": 3,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/0fabe7fb7e8197ecfb512c44e7ce08cc6112d02fa1bef9a9e08927219d0bbd0a320487.jpg",
   "categorias": [
@@ -3197,7 +3197,7 @@
   "nombre": "Gorra Made In Mato Bordada Trucker (Mod 5) - Por Mayor",
   "precio_proveedor": 6800,
   "stock_disponible": true,
-  "stock_cantidad": 7,
+  "stock_cantidad": 6,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/f75fba0f80497ce9a1f1d6d622ffa4c60c95a0b476ab656613a2007880a4b7cd320487.jpg",
   "categorias": [
@@ -3380,7 +3380,7 @@
   "nombre": "PLANA, Corte Japonés, Aerobill NEGRO",
   "precio_proveedor": 7000,
   "stock_disponible": true,
-  "stock_cantidad": 6,
+  "stock_cantidad": 5,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/0b8f66d60af1bdbea0b37eb79e97a6f903a5cb29d8b3bc13c55c64fc6448e2dd320487.jpg",
   "categorias": [
@@ -3801,7 +3801,7 @@
   "nombre": "Gabardina Esmerilada NEGRO",
   "precio_proveedor": 4500,
   "stock_disponible": true,
-  "stock_cantidad": 33,
+  "stock_cantidad": 31,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/af5003d36e569c914b5e31254203d00a4b04a4f4b4307f6066055af9c662d15b320487.jpg",
   "categorias": [
@@ -4110,7 +4110,7 @@
   "nombre": "BASEBALL Mod 10",
   "precio_proveedor": 6500,
   "stock_disponible": true,
-  "stock_cantidad": 3,
+  "stock_cantidad": 1,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/c634ed7bc2ff2a1b3cca11a763466a88e34a84391d116f2bea6e3ae420e0274d320487.jpg",
   "categorias": [
@@ -4126,8 +4126,8 @@
   "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/deportivas/baseball/baseball-mod-8",
   "nombre": "BASEBALL Mod 8",
   "precio_proveedor": 6500,
-  "stock_disponible": true,
-  "stock_cantidad": 1,
+  "stock_disponible": false,
+  "stock_cantidad": 0,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/fa32ef4c025f3efcb17607ffd7435fcee971e59938b876f47bb07f1402a22bbe320487.jpg",
   "categorias": [
@@ -4144,7 +4144,7 @@
   "nombre": "BASEBALL Mod 7",
   "precio_proveedor": 6500,
   "stock_disponible": true,
-  "stock_cantidad": 5,
+  "stock_cantidad": 4,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/b8bc63ce26706579cafd98f1dc47a77bae1d7500b1165deb7417c93ae4aec64c320487.jpg",
   "categorias": [
@@ -4160,8 +4160,8 @@
   "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/deportivas/baseball/baseball-mod-6",
   "nombre": "BASEBALL Mod 6",
   "precio_proveedor": 6500,
-  "stock_disponible": true,
-  "stock_cantidad": 2,
+  "stock_disponible": false,
+  "stock_cantidad": 0,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/ca32d3d00c449c21f8e2c9a4795d8374cec1dd030ba2554c74e474923997ef0d320487.jpg",
   "categorias": [
@@ -4177,8 +4177,8 @@
   "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/deportivas/baseball/baseball-mod-5",
   "nombre": "BASEBALL Mod 5",
   "precio_proveedor": 6500,
-  "stock_disponible": true,
-  "stock_cantidad": 1,
+  "stock_disponible": false,
+  "stock_cantidad": 0,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/ec00bd2011ffdc57450114f6bc79aba8982c89df10062aa72cc1e70c53558f51320487.jpg",
   "categorias": [
@@ -6218,7 +6218,7 @@
   "nombre": "Gorra Estilo Ciclista Nike Mod 74 - Por Mayor",
   "precio_proveedor": 6500,
   "stock_disponible": true,
-  "stock_cantidad": 2,
+  "stock_cantidad": 1,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/be190a05b1b049f0f04dce0f0e86451f98d1702c0d6a95920c506dfba9bbb5bb320487.jpg",
   "categorias": [
@@ -6625,7 +6625,7 @@
   "nombre": "TXC Modelo 18",
   "precio_proveedor": 6000,
   "stock_disponible": true,
-  "stock_cantidad": 4,
+  "stock_cantidad": 3,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/99867f2359cf5f216fcd3ab80630cd835da65a87d00129c0013c06b720d570a3320487.jpg",
   "categorias": [
@@ -6659,7 +6659,7 @@
   "nombre": "TXC Modelo 22",
   "precio_proveedor": 6000,
   "stock_disponible": true,
-  "stock_cantidad": 2,
+  "stock_cantidad": 1,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/087041ec1af543085ee68b2bf1d876c0f09ec3dfee743f149c6df4d96d08e5a8320487.jpg",
   "categorias": [
@@ -6909,7 +6909,7 @@
   "nombre": "TOMMY NEGRO bandera Colección Especial",
   "precio_proveedor": 3500,
   "stock_disponible": true,
-  "stock_cantidad": 3,
+  "stock_cantidad": 1,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/b38a921d0cc951c15cca680036bc63b63a125b9f8158cc3f2067f26bbbef2a8f320487.jpg",
   "categorias": [
@@ -7615,8 +7615,8 @@
   "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/deportivas/ny/ny-visera-plana-punto-de-encastre-azul",
   "nombre": "NY, visera PLANA, Punto de Encastre  AZUL",
   "precio_proveedor": 6300,
-  "stock_disponible": true,
-  "stock_cantidad": 1,
+  "stock_disponible": false,
+  "stock_cantidad": 0,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/f0a249828fef4df2b9e732fa23cc58b049f6eab6edee632433d0ef272396e479320487.jpg",
   "categorias": [
@@ -7632,8 +7632,8 @@
   "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/deportivas/buccaneers-1976-visera-plana-punto-de-encastre",
   "nombre": "BUCCANEERS 1976, visera PLANA, Punto de Encastre",
   "precio_proveedor": 8000,
-  "stock_disponible": true,
-  "stock_cantidad": 1,
+  "stock_disponible": false,
+  "stock_cantidad": 0,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/ec4dc567e7ad3fbadfb83d2cf71702c49f40b132e53a8a3c54610cd4a3887101320487.jpg",
   "categorias": [
@@ -9743,7 +9743,7 @@
   "nombre": "Gorra Layner&#039;s Plana Bordado (Mod 7) - Por Mayor",
   "precio_proveedor": 7500,
   "stock_disponible": true,
-  "stock_cantidad": 13,
+  "stock_cantidad": 12,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/5e259a2e0c4fe69cdeb6c11d5d04f292b3c5fdbe5a1ea768dba0e44cf48ff0cf320487.jpg",
   "categorias": [
@@ -9775,7 +9775,7 @@
   "nombre": "Gorra Layner&#039;s Plana Bordado (Mod 5) - Por Mayor",
   "precio_proveedor": 7500,
   "stock_disponible": true,
-  "stock_cantidad": 8,
+  "stock_cantidad": 7,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/c58683f404d3b20951d57f393ceba23483dfbd1cedb468dab8183c0ab85ab5a8320487.jpg",
   "categorias": [
@@ -14042,7 +14042,7 @@
   "nombre": "Gorra Vintage Crema Lisa Desgastada - Por Mayor",
   "precio_proveedor": 3600,
   "stock_disponible": true,
-  "stock_cantidad": 1330,
+  "stock_cantidad": 1327,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/d1f7385771c22a8332c3dbd2594077fc1abbdface8a004dea20f0f9176a14f36320487.jpg",
   "categorias": [
@@ -14106,7 +14106,7 @@
   "nombre": "Gorra Vintage Verde Lisa Desgastada - Por Mayor",
   "precio_proveedor": 3600,
   "stock_disponible": true,
-  "stock_cantidad": 959,
+  "stock_cantidad": 956,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/207f06e32e65c5127c3c99edb1c255ffb2e8c7de13209ded67c00d7713fbb909320487.jpg",
   "categorias": [
@@ -14122,7 +14122,7 @@
   "nombre": "Gorra Vintage Verde Pasto Lisa Desgastada - Por Mayor",
   "precio_proveedor": 3600,
   "stock_disponible": true,
-  "stock_cantidad": 169,
+  "stock_cantidad": 168,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/5c1e6d0de0528ee17acf2b9ccaee08563ee051ec267b310f7b14a9fedee9f2b6320487.jpg",
   "categorias": [
@@ -14218,7 +14218,7 @@
   "nombre": "Gorra Vintage Negro Lisa Desgastada - Por Mayor",
   "precio_proveedor": 3600,
   "stock_disponible": true,
-  "stock_cantidad": 3,
+  "stock_cantidad": 30,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/5bb77d78274c051f1b388826d1b9aa33c68a5b4fbcf3aa925c8e726d33751d9d320487.jpg",
   "categorias": [
@@ -14249,7 +14249,7 @@
  {
   "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/personajes/pantera-rosa-7",
   "nombre": "Pantera Rosa 7",
-  "precio_proveedor": 6300,
+  "precio_proveedor": 6800,
   "stock_disponible": true,
   "stock_cantidad": 1,
   "stock_ilimitado": false,
@@ -14265,7 +14265,7 @@
  {
   "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/personajes/pantera-rosa-6",
   "nombre": "Pantera Rosa 6",
-  "precio_proveedor": 6300,
+  "precio_proveedor": 6800,
   "stock_disponible": true,
   "stock_cantidad": 2,
   "stock_ilimitado": false,
