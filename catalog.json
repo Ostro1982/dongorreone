@@ -4,7 +4,7 @@
   "nombre": "Gorra LA New Era Curva Gabardina Bordada (Mod 9) - Por Mayor",
   "precio_proveedor": 6500,
   "stock_disponible": true,
-  "stock_cantidad": 4,
+  "stock_cantidad": 3,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/75d49712f86242a9bd1f6b0aa8a03d577eebd022c8fb1728b87ce45a549cd319320487.jpg",
   "categorias": [
@@ -157,7 +157,7 @@
   "nombre": "Gorra Adidas Gabardina Bordado (Mod 12) - Por Mayor",
   "precio_proveedor": 6500,
   "stock_disponible": true,
-  "stock_cantidad": 5,
+  "stock_cantidad": 4,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/bb506aaabcc39b5f585761318c9b610e4a3683e513a94579fbad58fb610f9e08320487.jpg",
   "categorias": [
@@ -309,8 +309,8 @@
   "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/deportivas/adidas/gorra-adidas-gabardina-bordado-mod-2-por-mayor",
   "nombre": "Gorra Adidas Gabardina Bordado (Mod 2) - Por Mayor",
   "precio_proveedor": 6500,
-  "stock_disponible": true,
-  "stock_cantidad": 1,
+  "stock_disponible": false,
+  "stock_cantidad": 0,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/45984260e54284586d26eb806c5c53d206f38d4e952bd38bbbea6291a7d831c2320487.jpg",
   "categorias": [
@@ -344,7 +344,7 @@
   "nombre": "Gorra NY NBA Plana Cerrada Flex (Mod 5) - Por Mayor",
   "precio_proveedor": 8000,
   "stock_disponible": true,
-  "stock_cantidad": 5,
+  "stock_cantidad": 4,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/91ed7c05b735913a808550937598e7993e8f659935247cab3474503bce2cf094320487.jpg",
   "categorias": [
@@ -446,7 +446,7 @@
   "nombre": "Gorra NY Baseball Plana Cerrada Flex  (Mod 1) - Por Mayor",
   "precio_proveedor": 8000,
   "stock_disponible": true,
-  "stock_cantidad": 3,
+  "stock_cantidad": 2,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/66d44b8258abdd51a617305ef5e417fb7178111a22f1551871acc4990a5ee3fc320487.jpg",
   "categorias": [
@@ -802,8 +802,8 @@
   "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/marca-ropa-y-diseno/billabong/gorra-billabong-tela-sarga-negro-por-mayor",
   "nombre": "Gorra Billabong Tela Sarga Negro - Por Mayor",
   "precio_proveedor": 7500,
-  "stock_disponible": false,
-  "stock_cantidad": 0,
+  "stock_disponible": true,
+  "stock_cantidad": 3,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/7d27d751850ed4fe94726d4c2330177a443a73c4c735fa8ac798236323814091320487.jpg",
   "categorias": [
@@ -837,7 +837,7 @@
   "nombre": "Gorra Billabong Tela Sarga Azul - Por Mayor",
   "precio_proveedor": 7500,
   "stock_disponible": true,
-  "stock_cantidad": 3,
+  "stock_cantidad": 2,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/d6c2247f2e4bed39af0e3c2549477118e68a067412f4753f3612c6520b4ae80d320487.jpg",
   "categorias": [
@@ -854,7 +854,7 @@
   "nombre": "Gorra LA Los Ángeles Tela Sarga Verde - Por Mayor",
   "precio_proveedor": 7500,
   "stock_disponible": true,
-  "stock_cantidad": 9,
+  "stock_cantidad": 8,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/6a6bd6de66a0d425a947c25bd61a64ff56e50610229a08ef71d1d9517ed4fd4f320487.jpg",
   "categorias": [
@@ -921,8 +921,8 @@
   "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/marca-ropa-y-diseno/champion/gorra-champion-gabardina-curva-hebilla-mod-11-por-mayor",
   "nombre": "Gorra Champion Gabardina Curva Hebilla (Mod 11) - Por Mayor",
   "precio_proveedor": 6500,
-  "stock_disponible": true,
-  "stock_cantidad": 1,
+  "stock_disponible": false,
+  "stock_cantidad": 0,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/b3cd4a2ae7f6b63b13ea7786da126cbc4c22c823ed30ef9767e61e2e027874e1320487.jpg",
   "categorias": [
@@ -939,7 +939,7 @@
   "nombre": "Gorra Champion Gabardina Curva Hebilla (Mod 10) - Por Mayor",
   "precio_proveedor": 6500,
   "stock_disponible": true,
-  "stock_cantidad": 3,
+  "stock_cantidad": 2,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/d3426fca2b3264231b0d08e73d7fd6143b0e0189d54f22fb8b3f24ffd9d47915320487.jpg",
   "categorias": [
@@ -973,7 +973,7 @@
   "nombre": "Gorra Champion Gabardina Curva Hebilla (Mod 8) - Por Mayor",
   "precio_proveedor": 6500,
   "stock_disponible": true,
-  "stock_cantidad": 2,
+  "stock_cantidad": 1,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/15d0cd999cd2363222094ee52bbd559395091f37fb22c74337a48961221bacd4320487.jpg",
   "categorias": [
@@ -1058,7 +1058,7 @@
   "nombre": "Gorra Champion Gabardina Curva Hebilla (Mod 3) - Por Mayor",
   "precio_proveedor": 6500,
   "stock_disponible": true,
-  "stock_cantidad": 3,
+  "stock_cantidad": 2,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/ff9606688e9eea62dfe8082511bdedccf264728af289f93b3a24c71faf8df6a4320487.jpg",
   "categorias": [
@@ -1074,8 +1074,8 @@
   "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/marca-ropa-y-diseno/champion/gorra-champion-gabardina-curva-hebilla-mod-2-por-mayor",
   "nombre": "Gorra Champion Gabardina Curva Hebilla (Mod 2) - Por Mayor",
   "precio_proveedor": 6500,
-  "stock_disponible": true,
-  "stock_cantidad": 1,
+  "stock_disponible": false,
+  "stock_cantidad": 0,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/aef7491821bd8175b3757016ee0907d85ee95a357ff913af0646fb71e40d9fce320487.jpg",
   "categorias": [
@@ -1420,7 +1420,7 @@
   "nombre": "Gorra Alpinestars Tela Sarga Verde - Por Mayor",
   "precio_proveedor": 7500,
   "stock_disponible": true,
-  "stock_cantidad": 5,
+  "stock_cantidad": 4,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/69d335b59c35a29920b42d647b1752dae4274f6a045170054a276539d6e289de320487.jpg",
   "categorias": [
@@ -2134,7 +2134,7 @@
   "nombre": "Gorra Rusty Tela Sarga Azul - Por Mayor",
   "precio_proveedor": 7500,
   "stock_disponible": true,
-  "stock_cantidad": 4,
+  "stock_cantidad": 3,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/8dabab34c466e4f7bc0a02d62ed06a0b6b4dd9b373a8f3fa09480d7cf18aec2b320487.jpg",
   "categorias": [
@@ -2151,7 +2151,7 @@
   "nombre": "Gorra Rusty Tela Sarga Verde - Por Mayor",
   "precio_proveedor": 7500,
   "stock_disponible": true,
-  "stock_cantidad": 4,
+  "stock_cantidad": 3,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/52f26e3b03aa8bd1f327c2ac65537e4f2cdc94900f966e653e980a4e0d1c3586320487.jpg",
   "categorias": [
@@ -2167,8 +2167,8 @@
   "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/deportivas/ny/gorra-ny-yankees-tela-sarga-celeste-por-mayor",
   "nombre": "Gorra NY Yankees Tela Sarga Celeste - Por Mayor",
   "precio_proveedor": 7500,
-  "stock_disponible": true,
-  "stock_cantidad": 1,
+  "stock_disponible": false,
+  "stock_cantidad": 0,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/06c9d9303236ba33ed9936c29df739a0decfa0f8a5c5be4cdbfc91231d6ab35b320487.jpg",
   "categorias": [
@@ -2717,7 +2717,7 @@
   "nombre": "Gorra Black Company Semicurva Bordada (Mod 16)",
   "precio_proveedor": 7500,
   "stock_disponible": true,
-  "stock_cantidad": 3,
+  "stock_cantidad": 2,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/0fb174b62e8da97f69f2e1f3ac6917dd7786b110f337b794af658ab09fd2645d320487.jpg",
   "categorias": [
@@ -3427,8 +3427,8 @@
   "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/marca-ropa-y-diseno/txc/txc-modelo-6",
   "nombre": "TXC Modelo 6",
   "precio_proveedor": 6000,
-  "stock_disponible": true,
-  "stock_cantidad": 1,
+  "stock_disponible": false,
+  "stock_cantidad": 0,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/32b96aaf534552d30469e30f1620a1c2e2c96275829046b0f06198427c9a48e7320487.jpg",
   "categorias": [
@@ -3445,7 +3445,7 @@
   "nombre": "TXC Modelo 8",
   "precio_proveedor": 6000,
   "stock_disponible": true,
-  "stock_cantidad": 2,
+  "stock_cantidad": 1,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/a5b666bfc46b4305998efe8cad512bb28b0d4cb7b174e0fc865e7855ede5b177320487.jpg",
   "categorias": [
@@ -3462,7 +3462,7 @@
   "nombre": "TXC Modelo 10",
   "precio_proveedor": 6000,
   "stock_disponible": true,
-  "stock_cantidad": 3,
+  "stock_cantidad": 2,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/21939ac4daac26adc9affcd6c5b5aeabd042e8327ed414ce24ca920a5e6a94ee320487.jpg",
   "categorias": [
@@ -7359,7 +7359,7 @@
   "nombre": "Gorra Black Company Curva Flex Bordada (Mod 15) - Por Mayor",
   "precio_proveedor": 7500,
   "stock_disponible": true,
-  "stock_cantidad": 4,
+  "stock_cantidad": 3,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/aa6302473a312362a4fde87c8baa843aa2500d70894e24b1daf66b81ddc282f1320487.jpg",
   "categorias": [
@@ -8600,8 +8600,8 @@
   "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/deportivas/la/la-los-angeles-crema-cnegro",
   "nombre": "LA, Los Ángeles, CREMA c/Negro",
   "precio_proveedor": 6300,
-  "stock_disponible": true,
-  "stock_cantidad": 1,
+  "stock_disponible": false,
+  "stock_cantidad": 0,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/25785546ad35b2836e7764d12ec9020137b41a9afa095e60c9671979d9ee3c8d320487.jpg",
   "categorias": [
@@ -9647,7 +9647,7 @@
   "nombre": "Gorra Layner&#039;s Plana Bordado (Mod 13) - Por Mayor",
   "precio_proveedor": 7500,
   "stock_disponible": true,
-  "stock_cantidad": 11,
+  "stock_cantidad": 10,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/87a94c65dfd71c90eca0a78e2149e15112b62f39084b41a288b232b7fc7bd48c320487.jpg",
   "categorias": [
