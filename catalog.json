@@ -2104,7 +2104,7 @@
   "nombre": "Gorra Champion Gabardina Curva Hebilla (Mod 9) - Por Mayor",
   "precio_proveedor": 6500,
   "stock_disponible": true,
-  "stock_cantidad": 2,
+  "stock_cantidad": 5,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/d44808c24ffa0152fb22ba675834c9cf8309d6ac8d8b8e3d4bbbc0ed54779f63320487.jpg",
   "categorias": [
@@ -2121,7 +2121,7 @@
   "nombre": "Gorra Champion Gabardina Curva Hebilla (Mod 8) - Por Mayor",
   "precio_proveedor": 6500,
   "stock_disponible": true,
-  "stock_cantidad": 1,
+  "stock_cantidad": 3,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/15d0cd999cd2363222094ee52bbd559395091f37fb22c74337a48961221bacd4320487.jpg",
   "categorias": [
@@ -2155,7 +2155,7 @@
   "nombre": "Gorra Champion Gabardina Curva Hebilla (Mod 6) - Por Mayor",
   "precio_proveedor": 6500,
   "stock_disponible": true,
-  "stock_cantidad": 4,
+  "stock_cantidad": 6,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/0add5045019654f1e63d193aa7afb176f6313927d03a1891c8761d504f45e982320487.jpg",
   "categorias": [
@@ -2172,7 +2172,7 @@
   "nombre": "Gorra Champion Gabardina Curva Hebilla (Mod 5) - Por Mayor",
   "precio_proveedor": 6500,
   "stock_disponible": true,
-  "stock_cantidad": 5,
+  "stock_cantidad": 6,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/143c5b90fbcbdc53599ac383b0e50c0d4148eb5efd2bd38eb2661589a012945e320487.jpg",
   "categorias": [
@@ -2219,11 +2219,28 @@
   "categoria_principal": "gorras"
  },
  {
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/marca-ropa-y-diseno/champion/gorra-champion-gabardina-curva-hebilla-mod-2-por-mayor",
+  "nombre": "Gorra Champion Gabardina Curva Hebilla (Mod 2) - Por Mayor",
+  "precio_proveedor": 6500,
+  "stock_disponible": false,
+  "stock_cantidad": 0,
+  "stock_ilimitado": false,
+  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/aef7491821bd8175b3757016ee0907d85ee95a357ff913af0646fb71e40d9fce320487.jpg",
+  "categorias": [
+   "verano",
+   "adulto",
+   "gorras",
+   "marca-ropa-y-diseno",
+   "champion"
+  ],
+  "categoria_principal": "gorras"
+ },
+ {
   "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/marca-ropa-y-diseno/champion/gorra-champion-gabardina-curva-hebilla-mod-1-por-mayor",
   "nombre": "Gorra Champion Gabardina Curva Hebilla (Mod 1) - Por Mayor",
   "precio_proveedor": 6500,
   "stock_disponible": true,
-  "stock_cantidad": 2,
+  "stock_cantidad": 10,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/070e217674835d8abc4b2aa14aefa7b52b7275bf7a7259eb6c3535c54514f19b320487.jpg",
   "categorias": [
@@ -2752,7 +2769,7 @@
   "nombre": "Gorra Vintage Rosa Lisa Desgastada - Por Mayor",
   "precio_proveedor": 3600,
   "stock_disponible": true,
-  "stock_cantidad": 8,
+  "stock_cantidad": 7,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/7d00434b120d6089a637698e931b47800b6de4cf9de57f96f7ee1f9b406cd93f320487.jpg",
   "categorias": [
@@ -2768,7 +2785,7 @@
   "nombre": "Gorra Vintage Lila Lisa Desgastada - Por Mayor",
   "precio_proveedor": 3600,
   "stock_disponible": true,
-  "stock_cantidad": 17,
+  "stock_cantidad": 16,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/047cd059d66bac014c6071a1ab268bf6a7b8bdd86138a3eb8fbaaa775df4af8a320487.jpg",
   "categorias": [
@@ -2776,6 +2793,23 @@
    "adulto",
    "gorras",
    "vintage"
+  ],
+  "categoria_principal": "gorras"
+ },
+ {
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/deportivas/la/gorra-la-dodgers-cerrada-negro-cblanco-por-mayor",
+  "nombre": "Gorra LA Dodgers Cerrada Negro c/blanco - Por Mayor",
+  "precio_proveedor": 7000,
+  "stock_disponible": true,
+  "stock_cantidad": 11,
+  "stock_ilimitado": false,
+  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/69bd8c73790558c8e1346f92e52cf741bc101b9c6c64acacfe1ee9cebba78564320487.jpg",
+  "categorias": [
+   "verano",
+   "adulto",
+   "gorras",
+   "deportivas",
+   "la"
   ],
   "categoria_principal": "gorras"
  },
@@ -4825,7 +4859,7 @@
   "nombre": "NY, New Era, BEIGE c/ Lino",
   "precio_proveedor": 6500,
   "stock_disponible": true,
-  "stock_cantidad": 4,
+  "stock_cantidad": 3,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/c396bd62bcdf42e25f8231c6238279a3dd823742fa79fdfbdff5cc5604e5ecdb320487.jpg",
   "categorias": [
@@ -5276,7 +5310,7 @@
   "nombre": "Gorra Moto Red Bull Mod 2",
   "precio_proveedor": 7500,
   "stock_disponible": true,
-  "stock_cantidad": 6,
+  "stock_cantidad": 5,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/0021d1ae32717cb6832ed939081d690435ffd82aec432cd35e31bedcfda5362d320487.jpg",
   "categorias": [
@@ -7916,6 +7950,22 @@
   "categoria_principal": "gorras"
  },
  {
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/auto/gorra-chevrolet-auto-mod-1-por-mayor",
+  "nombre": "Gorra Chevrolet Auto (Mod 1) - Por Mayor",
+  "precio_proveedor": 6500,
+  "stock_disponible": true,
+  "stock_cantidad": 5,
+  "stock_ilimitado": false,
+  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/29cb1b84610e2f145bd14f32794a210c50fef367bd997f15ed08493ae8daad88320487.jpg",
+  "categorias": [
+   "verano",
+   "adulto",
+   "gorras",
+   "auto"
+  ],
+  "categoria_principal": "gorras"
+ },
+ {
   "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/auto/gorra-auto-mercedes-benz-mod-1-por-mayor",
   "nombre": "Gorra Auto Mercedes Benz Mod 1 - Por Mayor",
   "precio_proveedor": 6500,
@@ -8065,6 +8115,22 @@
   "categoria_principal": "gorras"
  },
  {
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/deportivas/ny-new-era-crema-cblanco",
+  "nombre": "NY, New Era, CREMA c/Blanco",
+  "precio_proveedor": 6500,
+  "stock_disponible": true,
+  "stock_cantidad": 2,
+  "stock_ilimitado": false,
+  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/0c41535bf9b31fb56cccf1515402f8d1f3123629613f2cc9a62534cef9a4ff24320487.jpg",
+  "categorias": [
+   "verano",
+   "adulto",
+   "gorras",
+   "deportivas"
+  ],
+  "categoria_principal": "gorras"
+ },
+ {
   "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/deportivas/ny/ny-new-era-verde-manzana-cazul",
   "nombre": "NY, New Era, VERDE MANZANA c/Azul",
   "precio_proveedor": 6500,
@@ -8078,6 +8144,38 @@
    "gorras",
    "deportivas",
    "ny"
+  ],
+  "categoria_principal": "gorras"
+ },
+ {
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/auto/gorra-chevrolet-auto-mod-2-por-mayor",
+  "nombre": "Gorra Chevrolet Auto (Mod 2) - Por Mayor",
+  "precio_proveedor": 6500,
+  "stock_disponible": true,
+  "stock_cantidad": 5,
+  "stock_ilimitado": false,
+  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/dd083edb58acabe25ad72a0d58a68e0d25f90936254032cf6c31e20c9c395024320487.jpg",
+  "categorias": [
+   "verano",
+   "adulto",
+   "gorras",
+   "auto"
+  ],
+  "categoria_principal": "gorras"
+ },
+ {
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/auto/gorra-chevrolet-auto-mod-3-por-mayor",
+  "nombre": "Gorra Chevrolet Auto (Mod 3) - Por Mayor",
+  "precio_proveedor": 6500,
+  "stock_disponible": true,
+  "stock_cantidad": 5,
+  "stock_ilimitado": false,
+  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/235751f144f1a0870338024b21af8eee525b9a3d61fceaa4c4b049e1a0a34350320487.jpg",
+  "categorias": [
+   "verano",
+   "adulto",
+   "gorras",
+   "auto"
   ],
   "categoria_principal": "gorras"
  },
@@ -8603,6 +8701,22 @@
   "categoria_principal": "gorras"
  },
  {
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/auto/gorra-red-bull-auto-mod-3-por-mayor",
+  "nombre": "Gorra Red Bull Auto (Mod 3) - Por Mayor",
+  "precio_proveedor": 6500,
+  "stock_disponible": true,
+  "stock_cantidad": 5,
+  "stock_ilimitado": false,
+  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/aab9dd74094e31f8a32e6425c6e464375add16ca48182c2b3d74321f3d61820c320487.jpg",
+  "categorias": [
+   "verano",
+   "adulto",
+   "gorras",
+   "auto"
+  ],
+  "categoria_principal": "gorras"
+ },
+ {
   "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/auto/gorra-bmw-auto-mod-4-por-mayor",
   "nombre": "Gorra BMW Auto (Mod 4) - Por Mayor",
   "precio_proveedor": 6500,
@@ -8727,23 +8841,6 @@
    "adulto",
    "gorras",
    "moto"
-  ],
-  "categoria_principal": "gorras"
- },
- {
-  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/deportivas/ny/ny-new-era-verde-cblanco",
-  "nombre": "NY, New Era, VERDE c/BLANCO",
-  "precio_proveedor": 6500,
-  "stock_disponible": true,
-  "stock_cantidad": 1,
-  "stock_ilimitado": false,
-  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/f3ac068969667773fc03ae61c76eb3b8a71353a5163076316b6143113cd0cedb320487.jpg",
-  "categorias": [
-   "verano",
-   "adulto",
-   "gorras",
-   "deportivas",
-   "ny"
   ],
   "categoria_principal": "gorras"
  },
@@ -9139,26 +9236,9 @@
   "nombre": "NY, New Era, BEIGE c/BEIGE",
   "precio_proveedor": 6500,
   "stock_disponible": true,
-  "stock_cantidad": 7,
+  "stock_cantidad": 6,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/dd95b1d84523a5885942205446ade11191d1327fb7ab3d45aeaa90f15aede8dc320487.jpg",
-  "categorias": [
-   "verano",
-   "adulto",
-   "gorras",
-   "deportivas",
-   "ny"
-  ],
-  "categoria_principal": "gorras"
- },
- {
-  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/deportivas/ny/ny-new-era-beige-claro-con-blanco",
-  "nombre": "NY, New Era, BEIGE CLARO con Blanco",
-  "precio_proveedor": 6500,
-  "stock_disponible": true,
-  "stock_cantidad": 2,
-  "stock_ilimitado": false,
-  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/0c733d794699f5d742d0dc4d9bb1524d6b23dc6e4624ad5615ba2514cbc15a00320487.jpg",
   "categorias": [
    "verano",
    "adulto",
@@ -9224,7 +9304,7 @@
   "nombre": "NY, New Era, MOSTAZA con Blanco",
   "precio_proveedor": 6500,
   "stock_disponible": true,
-  "stock_cantidad": 16,
+  "stock_cantidad": 23,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/1b9d0bc1afa68a80dc7f5b4a9f1ccff32170423f0f0d3671ab6ec2cff9861854320487.jpg",
   "categorias": [
@@ -10171,6 +10251,23 @@
   "categoria_principal": "gorras"
  },
  {
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/deportivas/ny/ny-new-era-borgona-cblanco",
+  "nombre": "NY, New Era, BORGOÑA c/Blanco",
+  "precio_proveedor": 6500,
+  "stock_disponible": true,
+  "stock_cantidad": 1,
+  "stock_ilimitado": false,
+  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/d1a1ce07c6c317b9343d263fb59681fdf5d5b814c761163137c532d89807f040320487.jpg",
+  "categorias": [
+   "verano",
+   "adulto",
+   "gorras",
+   "deportivas",
+   "ny"
+  ],
+  "categoria_principal": "gorras"
+ },
+ {
   "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/deportivas/ny/ny-new-york-negro-cblanco",
   "nombre": "NY, New York, NEGRO c/Blanco",
   "precio_proveedor": 6500,
@@ -10235,6 +10332,38 @@
    "gorras",
    "deportivas",
    "nike"
+  ],
+  "categoria_principal": "gorras"
+ },
+ {
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/auto/gorra-red-bull-auto-mod-2-por-mayor",
+  "nombre": "Gorra Red Bull Auto (Mod 2) - Por Mayor",
+  "precio_proveedor": 6500,
+  "stock_disponible": true,
+  "stock_cantidad": 5,
+  "stock_ilimitado": false,
+  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/c1ccba76696f798a1fc7a93b9a6ae73c6ef1a06364af917bd0c33c34191813ee320487.jpg",
+  "categorias": [
+   "verano",
+   "adulto",
+   "gorras",
+   "auto"
+  ],
+  "categoria_principal": "gorras"
+ },
+ {
+  "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/auto/gorra-red-bull-auto-mod-1-por-mayor",
+  "nombre": "Gorra Red Bull Auto (Mod 1) - Por Mayor",
+  "precio_proveedor": 6500,
+  "stock_disponible": true,
+  "stock_cantidad": 5,
+  "stock_ilimitado": false,
+  "imagen": "https://d22fxaf9t8d39k.cloudfront.net/46073ea08c9393838b00df2e7dcc08bd27667d1d3593de61a57770311bd519c9320487.jpg",
+  "categorias": [
+   "verano",
+   "adulto",
+   "gorras",
+   "auto"
   ],
   "categoria_principal": "gorras"
  },
@@ -10356,7 +10485,7 @@
   "nombre": "Gorra Vintage Durazno Lisa Desgastada - Por Mayor",
   "precio_proveedor": 3600,
   "stock_disponible": true,
-  "stock_cantidad": 177,
+  "stock_cantidad": 176,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/5941435ccab5a215ccb51b20b68026113c16f4e25d6363f5c9a8f4ee41fd1947320487.jpg",
   "categorias": [
@@ -11592,7 +11721,7 @@
   "nombre": "Gorro ROCKY Liso CRUDO 19x28",
   "precio_proveedor": 2100,
   "stock_disponible": true,
-  "stock_cantidad": 104,
+  "stock_cantidad": 103,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/86690ec27a3bb7ca5a3aad11ad16b0cffca317533c7e1f494d79e8d40b98233a320487.jpg",
   "categorias": [
@@ -12172,8 +12301,8 @@
   "url": "https://gorrasdelparaiso.empretienda.com.ar/invierno/adulto/guantes/simil-mono/guante-simil-mono-negro-adulto",
   "nombre": "Guante SIMIL MONO Negro adulto",
   "precio_proveedor": 1575,
-  "stock_disponible": true,
-  "stock_cantidad": 1,
+  "stock_disponible": false,
+  "stock_cantidad": 0,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/8fc74169eb6fa1f5222b7dcf6a2c329e59035bcb74e17ca413c1b8f32c3dde5c320487.jpg",
   "categorias": [
@@ -13053,7 +13182,7 @@
   "nombre": "Gorro ROCKY con Parche Importado",
   "precio_proveedor": 2835,
   "stock_disponible": true,
-  "stock_cantidad": 10,
+  "stock_cantidad": 9,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/49779b7641883bd6041de811bd4e0a27c6d3860c20811f3af1c02bb67255a048320487.jpg",
   "categorias": [
@@ -15329,7 +15458,7 @@
   "nombre": "NY, New Era, ROSA con Blanco",
   "precio_proveedor": 6500,
   "stock_disponible": true,
-  "stock_cantidad": 2,
+  "stock_cantidad": 1,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/d784590d76ae9a9c479cc1daa636fea4a496289192851064e68e9f1a4acfa0ce320487.jpg",
   "categorias": [
@@ -15699,8 +15828,8 @@
   "url": "https://gorrasdelparaiso.empretienda.com.ar/verano/adulto/gorras/vintage/gorra-vintage-rojo-lisa-desgastada-por-mayor",
   "nombre": "Gorra Vintage Rojo Lisa Desgastada - Por Mayor",
   "precio_proveedor": 3600,
-  "stock_disponible": true,
-  "stock_cantidad": 1,
+  "stock_disponible": false,
+  "stock_cantidad": 0,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/3540e7ffc0002e92cddc482065c07f91e89f5bea2cbaab2e2c651216ac89dd79320487.jpg",
   "categorias": [
@@ -15716,7 +15845,7 @@
   "nombre": "Gorra Vintage Bordó Lisa Desgastada - Por Mayor",
   "precio_proveedor": 3600,
   "stock_disponible": true,
-  "stock_cantidad": 2,
+  "stock_cantidad": 1,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/b78161f45a5e870c0e3ff52d64d77d18415ce0bb98272256aa847127d0745890320487.jpg",
   "categorias": [
@@ -15764,7 +15893,7 @@
   "nombre": "Gorra Vintage Mostaza Lisa Desgastada - Por Mayor",
   "precio_proveedor": 3600,
   "stock_disponible": true,
-  "stock_cantidad": 431,
+  "stock_cantidad": 430,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/a70ccd9b8a22f9e3094bf138c420bf681fed1f5be49f54f0d80e1d5a27e2fbc6320487.jpg",
   "categorias": [
@@ -15780,7 +15909,7 @@
   "nombre": "Gorra Vintage Naranja Lisa Desgastada - Por Mayor",
   "precio_proveedor": 3600,
   "stock_disponible": true,
-  "stock_cantidad": 11,
+  "stock_cantidad": 10,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/2aae7ddd2018a82e2550e3d308cb3ef6f8c0e3b991a3fa06ee798c1f539fff11320487.jpg",
   "categorias": [
@@ -15812,7 +15941,7 @@
   "nombre": "Gorra Vintage Verde Lisa Desgastada - Por Mayor",
   "precio_proveedor": 3600,
   "stock_disponible": true,
-  "stock_cantidad": 946,
+  "stock_cantidad": 891,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/207f06e32e65c5127c3c99edb1c255ffb2e8c7de13209ded67c00d7713fbb909320487.jpg",
   "categorias": [
@@ -15876,7 +16005,7 @@
   "nombre": "Gorra Vintage Celeste Lisa Desgastada - Por Mayor",
   "precio_proveedor": 3600,
   "stock_disponible": true,
-  "stock_cantidad": 38,
+  "stock_cantidad": 37,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/b9b6ca6bb6194189521164e8d50f02d39e8151891a66dcb2ee2fa8c17081fd89320487.jpg",
   "categorias": [
@@ -15924,7 +16053,7 @@
   "nombre": "Gorra Vintage Negro Lisa Desgastada - Por Mayor",
   "precio_proveedor": 3600,
   "stock_disponible": true,
-  "stock_cantidad": 212,
+  "stock_cantidad": 211,
   "stock_ilimitado": false,
   "imagen": "https://d22fxaf9t8d39k.cloudfront.net/5bb77d78274c051f1b388826d1b9aa33c68a5b4fbcf3aa925c8e726d33751d9d320487.jpg",
   "categorias": [
